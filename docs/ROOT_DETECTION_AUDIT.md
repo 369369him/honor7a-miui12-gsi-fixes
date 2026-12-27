@@ -72,6 +72,6 @@ MEMORY_DISK=CLEAN
 ## Hardening boundaries
 
 1. Hide/suppress KernelSU modern supercall for untrusted UIDs at kernel level: requires kernel patch, not a normal module.
-2. Hide `/data/adb*` paths for non-root/non-manager UIDs via complete upstream SUSFS command interface: current p41 custom P0 layer is not compatible with upstream `ksu_susfs`/BRENE tools.
+2. Hide `/data/adb*` paths for non-root/non-manager UIDs. The custom 3.18 SUSFS layer reached 9 features in V3 all (`docs/M4_SUSFS_VERIFICATION.md`), but upstream `ksu_susfs`/BRENE helper binaries are not compatible with this custom command interface, so configuration must use the matching custom interface/kernel support.
 3. Disable USB debugging when not needed.
 4. True `user`/`Enforcing`/locked posture requires rebuilding system/vendor and SELinux policy; high risk on this GSI+EMUI8 vendor combination.

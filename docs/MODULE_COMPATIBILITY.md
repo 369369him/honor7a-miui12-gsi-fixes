@@ -33,7 +33,7 @@ sidex15 ksu_susfs show version:
 [-] Requires susfs v1.5.3+
 ```
 
-Conclusion: the current p41 custom SUSFS P0 compatibility layer does **not** implement the full upstream SUSFS userspace command interface. Most upstream SUSFS helper modules cannot actually work unless the kernel interface is completed/aligned.
+Conclusion: the p41 custom 3.18 SUSFS compatibility layer completed **9 features** in V3 all (`51 PASS / 0 FAIL`, see `docs/M4_SUSFS_VERIFICATION.md`) and later MIUI/p1a kernels descend from that lineage. However, the later probe with upstream `sidex15/susfs4ksu-module` and BRENE helper binaries showed they do **not** match this custom kernel/userspace command interface (`Requires susfs v1.5.3+` / `SUSFS operation not supported`). So upstream helper-based modules cannot simply be dropped in; internal `ksud` custom-interface features and upstream helper compatibility are different things.
 
 ## Sorted module list and SHA-256
 
@@ -41,7 +41,7 @@ Order = research/adaptation priority, not "install now".
 
 | # | Module | Version | SHA-256 | Compatibility |
 |---|---|---|---|---|
-| 01 | sidex15/susfs4ksu-module | `v1.5.2+_R28` | `abcd6bf456ea8189298d9e496faa440201d90e4f0bd93b83c0527589001c9376` | Not effective on current kernel; requires upstream SUSFS command interface. |
+| 01 | sidex15/susfs4ksu-module | `v1.5.2+_R28` | `abcd6bf456ea8189298d9e496faa440201d90e4f0bd93b83c0527589001c9376` | Upstream helper binary incompatible with custom 3.18 SUSFS command interface; do not assume it works. |
 | 02 | rrr333nnn333/BRENE | `v0.0.79` | `9dec830f5e9bb4f256d48c87b12b4c9a9ae10c6b87951b1f89b4d29d3fd52abc` | Install aborts on version detection; will not bootloop because it does not install. |
 | 03 | ahmed-alnassif/ReSuSFS | `v26.10.23` | `e09e71645170f715c3ce98ce74aa0f17fa1faba3e9533862010e905260e6dd34` | Installed then disabled; incompatible global props/settings/SELinux behavior. |
 | 04 | Dr-TSNG/ZygiskNext | `1.5.3` | `186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67` | Installed/enabled; framework only. |

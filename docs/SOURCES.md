@@ -34,7 +34,29 @@ Local mirror of the downloaded GSI/reference archive collection:
 
 ```text
 https://gofile.io/d/zvfsSHAK
+https://gofile.io/d/ot1EeqPV   # Redmi 3S land MIUI 12 port package
 ```
+
+Redmi 3S land package original AndroidFileHost fid:
+
+```text
+https://androidfilehost.com/?fid=4349826312261812391
+```
+
+## Other downloaded / reference packages
+
+- Open Camera 1.57 (F-Droid official repo):
+  https://f-droid.org/repo/net.sourceforge.opencamera_97.apk
+  SHA-256 `4a9c6d8c98d536e8858bb15c15aa405124e4190a23fe641e6e53cbeb35a930d9`
+- Google Play services 26.49.34 (APKMirror download page):
+  https://www.apkmirror.com/apk/google-inc/google-play-services/google-play-services-26-49-34-release/google-play-services-26-49-34-100400-1044288524-3-android-apk-download/
+  SHA-256 `76619825a8e0fb0fb40718c10357c5f59c82c57fd1356d52d5ce6041e2556c5b`
+- Coolapk Honor 7A toolbox / boot layout reference:
+  https://www.coolapk.com/feed/9469409
+- 4PDA partition expansion reference:
+  https://4pda.to/forum/index.php?showtopic=936581&view=findpost&p=107133640
+- GCC 4.9 toolchain repository used for kernel builds:
+  https://github.com/LineageOS/android_prebuilts_gcc_linux-x86_aarch64_aarch64-linux-android-4.9 @ `5e030eafe024784a73cdf47e6936ac0dbfc763dc`
 
 Do not flash the stock firmware package directly onto the currently patched device; it was used for read-only component/IMS reference.
 
@@ -75,6 +97,15 @@ Do not flash the stock firmware package directly onto the currently patched devi
 - `LineageOS/android_device_xiaomi_land` (Redmi 3S same-SoC init/USB reference): https://github.com/LineageOS/android_device_xiaomi_land
 - `LineageOS/android_kernel_xiaomi_msm8937`: https://github.com/LineageOS/android_kernel_xiaomi_msm8937
 - `erfanoabdi/ErfanGSIs` and `phhusson/treble_experimentations`: https://github.com/erfanoabdi/ErfanGSIs , https://github.com/phhusson/treble_experimentations
+- `FrostI7Alex/linux-huawei-aum` and `msm89x7-mainline/linux` (research only): https://github.com/FrostI7Alex/linux-huawei-aum , https://github.com/msm89x7-mainline/linux
+
+## MIUI ADB install / authorization research references
+
+Investigated, not redistributed:
+
+- https://leadroyal.cn/p/1189/
+- https://gist.github.com/the-eric-kwok/19b378d5ff0b02271a8307b144a4db35
+- https://magisk.dev/modules/enable-miui-adb/
 
 See `docs/KERNEL_MODIFICATIONS.md` for the compatibility warning: the modified p41 kernel is validated for LineageOS 17.1 GSI and the current MIUI 12 Global GSI, **not** for stock EMUI8.
 
