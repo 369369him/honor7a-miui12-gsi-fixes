@@ -1,0 +1,17 @@
+#!/sbin/sh
+# TWRP update-binary wrapper for Honor7A OneClick package
+
+set -e
+
+ZIP="$3"
+TMP=/tmp/honor7a_oneclick
+
+rm -rf "$TMP"
+mkdir -p "$TMP"
+
+echo "=== Honor7A AUM-AL00 OneClick TWRP Package ==="
+unzip -o "$ZIP" "tools/*" "config/*" -d "$TMP" >/dev/null
+
+sh "$TMP/tools/flash_rom.sh" "$ZIP" "$TMP"
+
+echo "=== DONE ==="
