@@ -1,0 +1,87 @@
+#!/system/bin/sh
+# diag_logctl - persistent on/off switch for the earlier boot-diagnostic loggers
+# lcdump (shell, /system/bin/lcdump.sh) and hvprobe (root/dumpstate, /system/bin/hvsh /system/bin/hvprobe.sh).
+# State is the flag file below. Original scripts were backed up on 2026-12-25.
+FLAG=/data/local/tmp/diag_logging.enabled
+
+usage() {
+  cat <<'EOF'
+Usage: diag_logctl on|off|status|restart
+  on      Enable diagnostic logging now and after future reboots.
+  off     Stop diagnostic logging now and keep it off after reboots.
+  status  Show mode, init service states and last logger tick (read-only).
+  restart Stop then start (only meaningful while enabled).
+Loggers: lcdump -> /data/local/tmp/lcdump and /data/local/tmp/hist/<boot_id>;
+         hvprobe -> /data/local/tmp/hvprobe (root/dumpstate).
+When off after a reboot, the init services stay as idle gate shells and do not read logs or write output.
+EOF
+}
+
+status() {
+  if [ -f "$FLAG" ]; then
+    echo "mode=ENABLED (flag $FLAG exists)"
+  else
+    echo "mode=OFF (flag $FLAG absent)"
+  fi
+  echo "init.svc.hvprobe=$(getprop init.svc.hvprobe)"
+  echo "init.svc.lcdump=$(getprop init.svc.lcdump)"
+  echo "uptime=$(cat /proc/uptime 2>/dev/null)"
+  if [ -f /data/local/tmp/lcdump/iter.txt ]; then
+    echo "last_lcdump_tick=$(cat /data/local/tmp/lcdump/iter.txt 2>/dev/null)"
+  else
+    echo "last_lcdump_tick=(none)"
+  fi
+  if [ -f /data/local/tmp/hvprobe/iter.txt ]; then
+    echo "last_hvprobe_tick=$(cat /data/local/tmp/hvprobe/iter.txt 2>/dev/null)"
+  else
+    echo "last_hvprobe_tick=(none)"
+  fi
+}
+
+stop_services() {
+  setprop ctl.stop hvprobe
+  setprop ctl.stop lcdump
+  sleep 1
+}
+
+case "$1" in
+  on|enable)
+    umask 022
+    : > "$FLAG" || { echo "ERROR: cannot create $FLAG"; exit 1; }
+    chown root:root "$FLAG" 2>/dev/null
+    chmod 0644 "$FLAG"
+    chcon u:object_r:shell_data_file:s0 "$FLAG" 2>/dev/null
+    stop_services
+    setprop ctl.start hvprobe
+    setprop ctl.start lcdump
+    sleep 1
+    echo "[diag_logctl] diagnostic logging ENABLED (persists across reboot; remember to turn off after diagnosis)"
+    status
+    ;;
+  off|disable)
+    rm -f "$FLAG"
+    stop_services
+    echo "[diag_logctl] diagnostic logging OFF (stopped now; stays off after reboot)"
+    status
+    ;;
+  status)
+    status
+    ;;
+  restart)
+    if [ ! -f "$FLAG" ]; then
+      echo "[diag_logctl] currently OFF; use 'on' first"
+      status
+      exit 0
+    fi
+    stop_services
+    setprop ctl.start hvprobe
+    setprop ctl.start lcdump
+    sleep 1
+    echo "[diag_logctl] restarted while ENABLED"
+    status
+    ;;
+  *)
+    usage
+    exit 2
+    ;;
+esac
