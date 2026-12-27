@@ -1,0 +1,8 @@
+# Copy the files you need to /external_sd/Honor7A_OneClick/
+# CONFIRM_WIPE_DATA
+# ROM=miui12
+# KERNEL=p1a
+# WIPE=YES
+# DRY_RUN=1
+# FORCE_PROFILE=AUM-AL00_2G_32G
+# ALLOW_UNVERIFIED_MODEL=NO
