@@ -1,0 +1,74 @@
+services.jar:classes.dex: CLASS Lcom/android/server/adb/AdbDebuggingManager$AdbDebuggingHandler$1;
+    METHOD <init> (Lcom/android/server/adb/AdbDebuggingManager$AdbDebuggingHandler; Landroid/os/Handler;)V
+    METHOD onChange (Z Landroid/net/Uri;)V
+services.jar:classes.dex: CLASS Lcom/android/server/adb/AdbDebuggingManager$AdbDebuggingHandler;
+    METHOD <init> (Lcom/android/server/adb/AdbDebuggingManager; Landroid/os/Looper;)V
+    METHOD <init> (Lcom/android/server/adb/AdbDebuggingManager; Landroid/os/Looper; Lcom/android/server/adb/AdbDebuggingManager$AdbDebuggingThread; Lcom/android/server/adb/AdbDebuggingManager$AdbKeyStore;)V
+    METHOD cancelJobToUpdateAdbKeyStore ()V
+    METHOD logAdbConnectionChanged (Ljava/lang/String; I Z)V
+    METHOD handleMessage (Landroid/os/Message;)V
+    METHOD registerForAuthTimeChanges ()V
+    METHOD scheduleJobToUpdateAdbKeyStore ()J
+services.jar:classes.dex: CLASS Lcom/android/server/adb/AdbDebuggingManager$AdbDebuggingThread;
+    METHOD <init> (Lcom/android/server/adb/AdbDebuggingManager;)V
+    METHOD closeSocketLocked ()V
+    METHOD listenToSocket ()V
+    METHOD openSocketLocked ()V
+    METHOD run ()V
+    METHOD sendResponse (Ljava/lang/String;)V
+    METHOD stopListening ()V
+services.jar:classes.dex: CLASS Lcom/android/server/adb/AdbDebuggingManager$AdbKeyStore;
+    METHOD $closeResource (Ljava/lang/Throwable; Ljava/lang/AutoCloseable;)V
+    METHOD <init> (Lcom/android/server/adb/AdbDebuggingManager;)V
+    METHOD <init> (Lcom/android/server/adb/AdbDebuggingManager; Ljava/io/File;)V
+    METHOD addUserKeysToKeyStore ()V
+    METHOD filterOutOldKeys ()Z
+    METHOD getKeyMap ()Ljava/util/Map;
+    METHOD getSystemKeysFromFile (Ljava/lang/String;)Ljava/util/Set;
+    METHOD init ()V
+    METHOD initKeyFile ()V
+    METHOD deleteKeyStore ()V
+    METHOD getAllowedConnectionTime ()J
+    METHOD getLastConnectionTime (Ljava/lang/String;)J
+    METHOD getNextExpirationTime ()J
+    METHOD isEmpty ()Z
+    METHOD isKeyAuthorized (Ljava/lang/String;)Z
+    METHOD persistKeyStore ()V
+    METHOD setLastConnectionTime (Ljava/lang/String; J)V
+    METHOD setLastConnectionTime (Ljava/lang/String; J Z)V
+    METHOD updateKeyStore ()V
+services.jar:classes.dex: CLASS Lcom/android/server/adb/AdbDebuggingManager;
+    METHOD <init> (Landroid/content/Context;)V
+    METHOD <init> (Landroid/content/Context; Ljava/lang/String; Ljava/io/File;)V
+    METHOD access$000 (Lcom/android/server/adb/AdbDebuggingManager;)Landroid/os/Handler;
+    METHOD access$100 (Lcom/android/server/adb/AdbDebuggingManager;)Lcom/android/server/adb/AdbDebuggingManager$AdbDebuggingThread;
+    METHOD access$1000 (Lcom/android/server/adb/AdbDebuggingManager;)V
+    METHOD access$102 (Lcom/android/server/adb/AdbDebuggingManager; Lcom/android/server/adb/AdbDebuggingManager$AdbDebuggingThread;)Lcom/android/server/adb/AdbDebuggingManager$AdbDebuggingThread;
+    METHOD access$1100 (Lcom/android/server/adb/AdbDebuggingManager; Ljava/lang/String;)V
+    METHOD access$200 (Lcom/android/server/adb/AdbDebuggingManager;)Z
+    METHOD access$202 (Lcom/android/server/adb/AdbDebuggingManager; Z)Z
+    METHOD access$300 (Lcom/android/server/adb/AdbDebuggingManager;)Ljava/util/List;
+    METHOD access$400 (Lcom/android/server/adb/AdbDebuggingManager;)V
+    METHOD access$500 (Lcom/android/server/adb/AdbDebuggingManager; Ljava/lang/String;)Ljava/lang/String;
+    METHOD access$600 (Lcom/android/server/adb/AdbDebuggingManager;)Ljava/lang/String;
+    METHOD access$602 (Lcom/android/server/adb/AdbDebuggingManager; Ljava/lang/String;)Ljava/lang/String;
+    METHOD access$700 (Lcom/android/server/adb/AdbDebuggingManager; Ljava/lang/String; Ljava/lang/String;)V
+    METHOD access$800 (Lcom/android/server/adb/AdbDebuggingManager;)Landroid/content/Context;
+    METHOD access$900 (Lcom/android/server/adb/AdbDebuggingManager; Ljava/lang/Iterable;)V
+    METHOD createConfirmationIntent (Landroid/content/ComponentName; Ljava/lang/String; Ljava/lang/String;)Landroid/content/Intent;
+    METHOD deleteKeyFile ()V
+    METHOD getAdbFile (Ljava/lang/String;)Ljava/io/File;
+    METHOD getFingerprints (Ljava/lang/String;)Ljava/lang/String;
+    METHOD sendPersistKeyStoreMessage ()V
+    METHOD startConfirmation (Ljava/lang/String; Ljava/lang/String;)V
+    METHOD startConfirmationActivity (Landroid/content/ComponentName; Landroid/os/UserHandle; Ljava/lang/String; Ljava/lang/String;)Z
+    METHOD startConfirmationService (Landroid/content/ComponentName; Landroid/os/UserHandle; Ljava/lang/String; Ljava/lang/String;)Z
+    METHOD writeKey (Ljava/lang/String;)V
+    METHOD writeKeys (Ljava/lang/Iterable;)V
+    METHOD allowDebugging (Z Ljava/lang/String;)V
+    METHOD clearDebuggingKeys ()V
+    METHOD denyDebugging ()V
+    METHOD dump (Lcom/android/internal/util/dump/DualDumpOutputStream; Ljava/lang/String; J)V
+    METHOD getAdbTempKeysFile ()Ljava/io/File;
+    METHOD getUserKeyFile ()Ljava/io/File;
+    METHOD setAdbEnabled (Z)V
