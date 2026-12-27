@@ -595,7 +595,7 @@ v17：17:08 429 时仍无产物
 后续阶段：
 v20：keymaster vendor 库等长改属性名（已改 vendor 文件）
 v21：product symlink
-v24：runtime-permissions.xml 指纹 workaround（脆弱）
+v17：runtime-permissions.xml 指纹 workaround（脆弱；后期另有 v24 CIL/策略 allow 相关记录，引用时须按当前章节原始出处区分）
 v27：wifi-service.jar DataIntegrityChecker.update() NOP
 ```
 
@@ -619,7 +619,7 @@ FingerprintService 含 MIUI 专属 ro.build.product==olive → ctl.stop vendor.f
 ```text
 lcdump：shell 域，记录 logcat 与一般状态
 hvsh：mksh 拷贝，chcon dumpstate_exec，init 执行后转入 dumpstate 域
-hvprobe.sh：dumpstate 域，可读 kmsg 与 /proc，写 /data/local/tmp/hvprobe
+hvprobe.sh：dumpstate 域，可读 kmsg 与 /proc，输出写 /data/local/tmp/hvprobe
 ```
 
 SELinux 权限依据：
@@ -636,7 +636,8 @@ v16 探针细节：
 ```text
 /system/bin/hvsh：/system/bin/sh 拷贝，chcon u:object_r:dumpstate_exec:s0
 /system/etc/init/hvprobe.rc：service hvprobe /system/bin/hvsh /system/bin/hvprobe.sh
-/data/local/tmp/hvprobe.sh：每 2 秒落盘 dmesg、getprop、ps、/proc、healthd 的 SELinux 域/wchan/stack/fd、lshal、tombstones
+/system/bin/hvprobe.sh（标 dumpstate_exec）：每 2 秒落盘 dmesg、getprop、ps、/proc、healthd 的 SELinux 域/wchan/stack/fd、lshal、tombstones
+dumpstate 对普通 system_file 仅 execute_no_trans/dir search，不能读 /system 下普通文件；脚本自身标 dumpstate_exec 后才能被读取执行。
 ```
 
 ---
@@ -851,7 +852,7 @@ com.android.phone 约每 2 秒崩 UnsupportedOperationException
   - QTI 只激活 DDS 一路 IMS；
 - 双卡 `LOADED,LOADED`，`com.android.phone` 稳定；
 - 真实 VoLTE 通话打通并重启持久化；
-  - 4 次通话约 154 秒，未做付费短信端到端；
+  - 4 次通话约 154 秒；用户手动完成两卡间及跨机短信收发（DSDS 单通并发受限），助手未主动发起计费/付费短信端到端测试；
 - DSDS 单通限制仍在。
 
 ### 10.5 GMS ANR
@@ -885,7 +886,7 @@ com.android.phone 约每 2 秒崩 UnsupportedOperationException
  notification LED：红、绿均可用
 麦克风：用户要求跳过，未判定
 拍照闪光：OpenCamera 拍照瞬间闪光正常
-指纹：HAL 在线，但 Settings 缺 ChooseLockPattern/ChooseLockPassword，无法设置锁屏凭证和录入指纹
+指纹：HAL 在线，但 Settings 缺 ChooseLockPattern/ChooseLockPassword，无法完成常规锁屏凭证设置与录入流程；原始交接中同时存在 count=0 与刷内核后 count=1 的观察，公开口径保留“录入流程不可用、HAL 存活”，不硬判已录入数量
 Step Counter / Significant Motion 仅 HAL 暴露，未专门步行计数验收
 notification LED 自动呼吸节奏未单独验收
 torch-light1 未单独点亮验收
@@ -1364,12 +1365,14 @@ USB debugging 授权弹窗不出现
 指南针/陀螺仪硬件不提供
 单外放扬声器，无立体声双扬
 Root 检测：强检测 App 仍可通过 supercall、磁盘、bootloader、调试属性命中
-Early 12-23：com.android.phone 崩溃循环（siminfo/-1；禁用后变 Unknown URI siminfo）
-camera.provider@2.4 反复重启（DeviceInfo3: Converted ICameraDevice instance to nullptr，torch -2）
+Early 12-23 中间态，已由 telephony-common.jar 负 subId 早退修复并恢复两包：
+  com.android.phone 崩溃循环（siminfo/-1；禁用后变 Unknown URI siminfo）
+Early 12-23 中间态，已证伪为 MIUI 相机私有 vendor tag 问题：
+  camera.provider@2.4 反复重启（DeviceInfo3: Converted ICameraDevice instance to nullptr，torch -2）
 GNSS HAL 已注册但 location_mode=0 默认关
 Step Counter / Significant Motion 仅 HAL 暴露；notification LED 自动呼吸未验；torch-light1 未单独点亮
 GMS 账号登录 / Play 下载与重启持久未专项验收
-付费短信端到端未测试
+助手未主动发起付费短信测试；用户手动两卡间及跨机短信收发已通过，仅 DSDS 单通并发受限
 ```
 
 ---
