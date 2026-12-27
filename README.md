@@ -109,6 +109,9 @@
 28. `tools/one_click_flash/README.md`
 29. `docs/LOS17_RELEASE_INDEX.md`
 30. `docs/REPOSITORY_ORGANIZATION.md`
+31. `docs/MIUI12_RELEASE_INDEX.md`
+32. `docs/STOCK_FIRMWARE_MODEL_INDEX.md`
+33. `docs/RELATED_GITHUB_PROJECTS.md`
 
 ---
 
@@ -221,3 +224,6 @@ This is a GitHub-ready, sanitized collection of scripts, patches, documentation,
 28. `tools/one_click_flash/README.md`
 29. `docs/LOS17_RELEASE_INDEX.md`
 30. `docs/REPOSITORY_ORGANIZATION.md`
+31. `docs/MIUI12_RELEASE_INDEX.md`
+32. `docs/STOCK_FIRMWARE_MODEL_INDEX.md`
+33. `docs/RELATED_GITHUB_PROJECTS.md`
