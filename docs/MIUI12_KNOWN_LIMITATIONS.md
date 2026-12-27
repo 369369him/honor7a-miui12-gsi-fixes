@@ -1,5 +1,7 @@
 # MIUI 12 Global GSI：已知缺陷、不足与安全边界
 
+## 中文版
+
 > 本文件集中说明当前 Honor 7A AUM-AL00 上 MIUI 12 Global GSI 修复态的已知不足。  
 > 它不是“失败清单”，而是当前系统真实状态的公开边界：哪些能修、哪些只是缓解、哪些不能在本机当前形态下修。
 
@@ -139,3 +141,149 @@ TrebleApp.racefix.apk
 - 最大检测暴露：unlocked/orange、userdebug、ro.debuggable=1、KernelSU/磁盘痕迹；
 - 最大功能短板：指纹录入、默认相机/浏览器、Health app、2.7GB 内存压力；
 - 最大维护风险：没有单一完整镜像快照，原地补丁链长。
+
+---
+
+## English Version
+
+# MIUI 12 Global GSI: Known Limitations, Weaknesses, and Security Boundaries
+
+> This document summarizes the known weaknesses of the current repaired MIUI 12 Global GSI setup on Honor 7A AUM-AL00.  
+> It is not a failure list; it is the public boundary of the current system: what was fixed, what was only mitigated, and what cannot be fixed in the current form.
+
+## 1. SELinux is currently Permissive, not Enforcing
+
+Stated clearly to avoid misunderstanding:
+
+```text
+getenforce                 = Permissive
+ro.boot.selinux            = permissive
+actual runtime SELinux     = Permissive
+```
+
+Reasons:
+
+1. The current system is a **MIUI 12 Global GSI + EMUI 8 vendor** hybrid.
+2. Android 10 framework and Android 8.0 EMUI8 vendor/SELinux policies are not fully compatible.
+3. Earlier sdfix3/sdfix4 enabled `CONFIG_SECURITY_SELINUX_DEVELOP` and `CONFIG_SECURITY_SELINUX_BOOTPARAM`, but user-space still switched SELinux back to Enforcing, causing HAL, property, and service failures.
+4. Final **sdfix5** forces `new_value = 0` in `security/selinux/selinuxfs.c::sel_write_enforce()`, keeping runtime SELinux truly Permissive.
+
+Consequences:
+
+```text
+Weaker security isolation;
+avc denied events are logged but do not actually block access;
+strong root detectors can flag Permissive SELinux;
+banking, payment, Play Integrity / Key Attestation are harder to pass;
+this is not a cosmetic "Enforcing" spoof.
+```
+
+Do not confuse this with KernelSU:
+
+```text
+KernelSU selinux_hide / fake_status may make detector views show enforcing=1,
+but that is not true Enforcing.
+```
+
+Returning to true Enforcing would require a full SELinux policy adaptation for vendor/framework permissions and avc denials. That is high risk and may cause boot failure or HAL crashes. This repository does **not** claim true Enforcing has been achieved.
+
+## 2. Bootloader and debug posture remain exposed
+
+Known current security posture:
+
+```text
+ro.boot.verifiedbootstate=orange
+ro.boot.flash.locked=0
+ro.debuggable=1
+ro.build.type=userdebug
+ro.adb.secure=0
+SELinux=Permissive
+KernelSU / ReSukiSU present
+su / /data/adb/ksu / ksud / /data/adb/modules present
+```
+
+These cannot be fully hidden by the current SUSFS setup.  
+`SecurityRiskAndroid` measured `SCORE=23 / VERDICT=BLOCK`, mainly hitting KernelSU supercall, `/data/adb` disk artifacts, bootloader state, build props, USB debugging, and a conservative JIT memfd false positive. See `docs/ROOT_DETECTION_AUDIT.md`.
+
+## 3. Fingerprint and lockscreen credentials
+
+```text
+Fingerprint HAL is online;
+Settings lacks ChooseLockPattern / ChooseLockPassword;
+the normal lockscreen credential setup and fingerprint enrollment flow cannot be completed.
+```
+
+The original handoffs contain both `count=0` and post-kernel-flash `count=1` observations. The public wording preserves “HAL alive, enrollment flow unavailable” and does not hard-claim a specific enrolled count.
+
+## 4. Default components and app issues
+
+```text
+Default browser is unset; http links open a chooser;
+default camera is unset;
+MIUI camera depends on Xiaomi private vendor tag xiaomi.ai.asd.enabled and may crash;
+standard Camera2 app Open Camera works for rear/front;
+com.mi.health may crash due to missing libwcdb.so inside its APK;
+Notes / SoundRecorder permissions previously required manual grant;
+USB debugging authorization dialog does not appear on this GSI; it relies on ro.adb.secure=0 or an allowlist.
+```
+
+## 5. Region, identity, and OTA mismatch
+
+```text
+ro.miui.build.region=global
+ro.product.locale=en-GB
+ro.product.locale.language=zh
+ro.product.locale.region=CN
+persist.sys.locale=zh-CN
+ro.hw.country=cn
+ro.product.manufacturer=Xiaomi
+ro.product.system.model=Redmi 8
+ro.product.system.device=olive
+ro.build.display.id=AUM-AL00 8.0.0.204(C00)
+```
+
+This is the expected mix of a Global GSI and Honor EMUI8 vendor.  
+The system updater may misdetect the device and offer a MIUI 12.5 OTA. **Do not install it**; it may overwrite the current port, kernel, or partitions.
+
+## 6. Hardware and resource limits
+
+```text
+MemTotal about 2.7GB, zram 1.5GB, tight memory, noticeable background kills;
+AOSP low_ram mode is not enabled;
+single external speaker, no stereo dual speakers;
+no compass/gyroscope provided by hardware/ODM;
+vibrator driver responds but there is no physical feel, likely hardware or flex cable;
+notification LED red/green works, automatic breathing rhythm not fully verified;
+Step Counter / Significant Motion are only HAL-exposed and were not tested for step counting.
+```
+
+## 7. Maintenance cost of the patch chain
+
+The current system/vendor/data are not a byte-for-byte snapshot of any single complete image:
+
+```text
+v17 is the last complete system image;
+v20/v21/v24/v27/sdfix5 plus brightness/WiFi/telephony/GMS/flashlight/Xmsf/DocumentsUI/P1/hotspot patches were applied in place;
+reflashing v17 loses later fixes;
+the public repo contains only scripts, notes, and evidence, not a one-click restore image.
+```
+
+The hotspot fix also depends on:
+
+```text
+KernelSU module honor7a_hostapd_bridge
+VINTF manifest_wifi_hostapd.xml
+wifi-service.jar v6
+TrebleApp.racefix.apk
+```
+
+The last two are third-party or derived binaries and are not published.
+
+## 8. Conclusion
+
+The current system is a usable, heavily tested experimental port, but **not a stock-equivalent security state**:
+
+- Largest security weakness: **SELinux is actually Permissive**;
+- Largest detection exposure: unlocked/orange, userdebug, ro.debuggable=1, KernelSU/disk traces;
+- Largest functional weaknesses: fingerprint enrollment, default camera/browser, Health app, 2.7GB memory pressure;
+- Largest maintenance risk: no single complete image snapshot and a long in-place patch chain.
