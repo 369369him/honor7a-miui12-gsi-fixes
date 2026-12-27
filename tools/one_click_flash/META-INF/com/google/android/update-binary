@@ -1,5 +1,5 @@
 #!/sbin/sh
-# TWRP update-binary wrapper for Honor7A OneClick package
+# TWRP update-binary wrapper for Honor7A profile-aware framework
 
 set -e
 
@@ -9,9 +9,9 @@ TMP=/tmp/honor7a_oneclick
 rm -rf "$TMP"
 mkdir -p "$TMP"
 
-echo "=== Honor7A AUM-AL00 OneClick TWRP Package ==="
-unzip -o "$ZIP" "tools/*" "config/*" -d "$TMP" >/dev/null
+echo "=== Honor7A AUM-AL00 Profile-Aware OneClick Framework ==="
+unzip -o "$ZIP" "tools/*" "config/*" "profiles/*" -d "$TMP" >/dev/null
 
-sh "$TMP/tools/flash_rom.sh" "$ZIP" "$TMP"
+sh "$TMP/tools/flash_selected.sh" "$ZIP" "$TMP"
 
 echo "=== DONE ==="
