@@ -1,0 +1,37 @@
+#!/system/bin/sh
+# Honor 7A AUM-AL00 / EMUI8 legacy supplicant start wrapper.
+# The stock service starts wpa_supplicant before the WLAN driver has recreated
+# wlan0, so every runtime Wi-Fi re-enable fails with "No such device".
+# Wait for the real station interface, then exec the original vendor daemon
+# on wlan0 only (p2p0 is not needed for station Wi-Fi and is transient).
+#
+# Hot-toggle fix (2026-12-25): when Wi-Fi is switched off, the Huawei built-in
+# WLAN driver is unloaded and wlan0 disappears.  MIUI's WiFi HAL starts again
+# when the user turns Wi-Fi back on, but does not ask init to reload the
+# driver.  The framework starts this service on every re-enable, so trigger
+# the existing vendor init property here before waiting for wlan0.
+if [ ! -e /sys/class/net/wlan0 ]; then
+    if [ "$(getprop wlan.driver.trigger)" = "start" ]; then
+        setprop wlan.driver.trigger stop
+        sleep 0.1
+    fi
+    setprop wlan.driver.trigger start
+    # Fallback in case the property service rejects the transition.
+    if [ ! -e /sys/class/net/wlan0 ]; then
+        sleep 0.2
+    fi
+    if [ ! -e /sys/class/net/wlan0 ]; then
+        echo start > /proc/wifi_built_in/wifi_start 2>/dev/null
+    fi
+fi
+i=0
+while [ ! -e /sys/class/net/wlan0 ] && [ "$i" -lt 100 ]; do
+    sleep 0.1
+    i=$((i + 1))
+done
+sleep 0.3
+exec /vendor/bin/hw/wpa_supplicant \
+    -iwlan0 -Dnl80211 -c/data/misc/wifi/wpa_supplicant.conf \
+    -I/vendor/etc/wifi/wpa_supplicant_overlay.conf \
+    -O/data/misc/wifi/sockets -dd \
+    -e/data/misc/wifi/entropy.bin -g@android:wpa_wlan0
