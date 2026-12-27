@@ -1,0 +1,130 @@
+Tasks: 505 total,   1 running, 502 sleeping,   0 stopped,   2 zombie
+  Mem:      2.7G total,      2.6G used,      151M free,      928K buffers
+ Swap:      1.5G total,      1.0G used,      464M free,      1.2G cached
+800%cpu   3%user   0%nice  23%sys 774%idle   0%iow   0%irq   0%sirq   0%host
+%CPU
+22.8
+ 2.8
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+---load---
+7.09 7.06 7.09 1/2867 26585
+---vmstat---
+---mem---
+MemFree:          154412 kB
+MemAvailable:    1529980 kB
+SwapTotal:       1572860 kB
+SwapFree:         475448 kB
+---batterystats-summary---
+Charge step durations:
+  #0: +7m13s435ms to 100 (screen-off, power-save-off, device-idle-off)
+  #1: +6m1s204ms to 99 (screen-off, power-save-off, device-idle-off)
+  #2: +3m44s747ms to 98 (screen-off, power-save-off, device-idle-off)
+  #3: +2m40s533ms to 97 (screen-off, power-save-off, device-idle-off)
+  Estimated charge time remaining: 0
+
+Statistics since last charge:
+  System starts: 0, currently on battery: false
+  Estimated battery capacity: 3157 mAh
+  Min learned battery capacity: 3000 mAh
+  Max learned battery capacity: 3000 mAh
+  Time on battery: 551ms (0.0%) realtime, 551ms (100.0%) uptime
+  Time on battery screen off: 0ms (0.0%) realtime, 0ms (0.0%) uptime
+  Time on battery screen doze: 0ms (0.0%)
+  Total run time: 56m 53s 385ms realtime, 56m 53s 384ms uptime
+  Charge time remaining: 0ms 
+  Discharge: 0 mAh
+  Screen off discharge: 0 mAh
+  Screen doze discharge: 0 mAh
+  Screen on discharge: 0 mAh
+  Device light doze discharge: 0 mAh
+  Device deep doze discharge: 0 mAh
+  Start clock time: 2026-12-27-10-42-54
+  Screen on: 551ms (100.0%) 0x, Interactive: 551ms (100.0%)
+  Screen brightnesses:
+    dark 551ms (100.0%)
+
+  CONNECTIVITY POWER SUMMARY START
+  Logging duration for connectivity statistics: 551ms 
+  Cellular Statistics:
+     Cellular kernel active time: 0ms (0.0%)
+     Cellular Sleep time:  0ms (0.0%)
+     Cellular Idle time:   0ms (0.0%)
+     Cellular Rx time:     0ms (0.0%)
+     Cellular Tx time:     
+       less than 0dBm:  0ms (0.0%)
+       0dBm to 8dBm:  0ms (0.0%)
+       8dBm to 15dBm:  0ms (0.0%)
+       15dBm to 20dBm:  0ms (0.0%)
+       above 20dBm:  0ms (0.0%)
+     Cellular data received: 0B
+     Cellular data sent: 0B
+     Cellular packets received: 0
+     Cellular packets sent: 0
+     Cellular Radio Access Technology:
+       none 551ms (100.0%) 
+     Cellular Rx signal strength (RSRP):
+       great (greater than -98dBm):  551ms (100.0%) 
+  Wifi Statistics:
+     Wifi kernel active time: 551ms (100.0%)
+     WiFi Scan time:  0ms (0.0%)
+     WiFi Sleep time:  551ms (100.0%)
+     WiFi Idle time:   0ms (0.0%)
+     WiFi Rx time:     0ms (0.0%)
+     WiFi Tx time:     0ms (0.0%)
+     Wifi data received: 0B
+     Wifi data sent: 0B
+     Wifi packets received: 0
+     Wifi packets sent: 0
+     Wifi states:
+       sta 551ms (100.0%) 
+     Wifi supplicant states:
+       completed 551ms (100.0%) 
+     Wifi Rx signal strength (RSSI):
+         great (greater than -55dBm): 551ms (100.0%) 
+  GPS Statistics:
+     GPS signal quality (Top 4 Average CN0):
+      poor (less than 20 dBHz): 0ms (0.0%) 
+      good (greater than 20 dBHz): 0ms (0.0%) 
+  CONNECTIVITY POWER SUMMARY END
+
+  Bluetooth total received: 0B, sent: 0B
+  Bluetooth scan time: 0ms 
+     Bluetooth Idle time:   2m 26s 613ms (26608.5%)
+     Bluetooth Rx time:     3m 18s 340ms (35996.4%)
+     Bluetooth Tx time:     323ms (58.6%)
+
+  Device battery use since last full charge
+    Amount discharged (lower bound): 0
+    Amount discharged (upper bound): 0
+    Amount discharged while screen on: 0
+    Amount discharged while screen off: 0
+    Amount discharged while screen doze: 0
+
+  Estimated power use (mAh):
+    Capacity: 2950, Computed drain: 0.0285, actual drain: 0
+    Screen: 0.0262 Excluded from smearing
+    Cell standby: 0.00153 ( radio=0.00153 ) Excluded from smearing
+    Idle: 0.000612 Excluded from smearing
+Failed to write while dumping service batterystats: Broken pipe
