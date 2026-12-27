@@ -33,8 +33,8 @@ case "$FEATURE" in
 esac
 
 case "$(uname -r)" in
-  *icrosoft*|*WSL*) ROOT=<USER_HOME>/WorkBuddy/2026-12-16-20-17-14 ;;
-  *)                ROOT=<USER_HOME>/WorkBuddy/2026-12-16-20-17-14 ;;
+  *icrosoft*|*WSL*) ROOT=<WORK_ROOT> ;;
+  *)                ROOT=<WORK_ROOT> ;;
 esac
 
 ADB="$ROOT/tools/platform-tools/adb.exe"
