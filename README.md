@@ -1,5 +1,7 @@
 # Honor 7A (AUM-AL00) MIUI 12 Global GSI Fixes & Research
 
+> **免责声明 / Disclaimer:** 本仓库仅记录个人实验与脱敏研究资料，不是刷机教程、成品 ROM、技术支持或保修承诺。任何参考、照搬、运行或改编本仓库内容导致的设备无法开机、基带/IMEI/分区/内核损坏、数据丢失或其他损失，均由操作者自行承担；作者与仓库所有者不承担责任。详见 [docs/DISCLAIMER.md](docs/DISCLAIMER.md)。
+
 中文说明：这是面向 GitHub 整理的 **Honor 7A / 荣耀畅玩 7A (AUM-AL00)** 移植与修复资料包。内容只包含本人编写的脚本、补丁、文档和脱敏后的诊断记录；不包含任何原厂固件、vendor/system 镜像、MIUI/Honor 专有 APK、第三方 root 管理器 APK、IMEI、序列号、ADB 公钥或 Wi-Fi 密码。
 
 English summary: A curated, sanitized collection of scripts, patches, diagnostic notes, and root-hiding research for Honor 7A (AUM-AL00) running MIUI 12 Global GSI on an EMUI 8 vendor base with KernelSU/ReSukiSU and a custom p41 kernel.
@@ -58,6 +60,7 @@ English summary: A curated, sanitized collection of scripts, patches, diagnostic
 - Scripts are device-specific research artifacts. Review before running; keep boot/kernel/partition backups.
 - Third-party modules and detectors are referenced by official URL and SHA-256 only; binaries are not redistributed here.
 - **Kernel compatibility:** the modified p41 kernel is validated for LineageOS 17.1 GSI and the current MIUI 12 Global GSI only. It may **not** boot or behave correctly with stock EMUI8; do not flash stock firmware over it without full backups. See `docs/KERNEL_MODIFICATIONS.md`.
+- **No responsibility:** this is personal research/evidence only. Flashing, partition writes, kernel builds, baseband/NV/calibration operations, and use of third-party binaries are entirely at the operator's own risk. See `docs/DISCLAIMER.md`.
 
 ## Quick reading order
 
@@ -79,3 +82,8 @@ English summary: A curated, sanitized collection of scripts, patches, diagnostic
 16. `docs/HEALTHD_VINTF_ROOT_CAUSE.md`
 17. `docs/EARLY_BOOT_DIAGNOSTIC_PROBES.md`
 18. `docs/USB_SELINUX_RECOVERY_LESSONS.md`
+19. `docs/REPRODUCTION_RUNBOOK.md`
+20. `docs/EXTERNAL_BINARY_PROVENANCE.md`
+21. `docs/HOTSPOT_V6_PATCH_NOTES.md`
+22. `tools/hotspot_bridge/README_BUILD.md`
+23. `docs/DISCLAIMER.md`
