@@ -23,6 +23,12 @@ English summary: A curated, sanitized collection of scripts, patches, diagnostic
 | `evidence/` | Sanitized read-only diagnostics, detector log, checksums, class/string scan summaries |
 | `MANIFEST.sha256` | SHA-256 checksums for all packaged files |
 
+## What is intentionally not included
+
+- Proprietary firmware, vendor/system images, recovery images, DTBs, boot/kernel images, MIUI/Honor APKs, GuardProvider, TrebleApp, DocumentsUI APK, Google Play services APK, Open Camera APK, ReSukiSU manager APK, third-party detector APKs, and third-party module ZIPs.
+- Personal data: IMEI, serial number, Wi-Fi passwords, ADB keys, Xiaomi account information, phone numbers, emails, or raw unredacted logs.
+- WSL virtual disk (`ext4.vhdx`) and full kernel source tree.
+
 ## Verified fixes / features
 
 - **WiFi compatibility**: generic framework-side cipher/key-management filtering fix for old EMUI8 supplicant; verified with multiple fresh WPA/WPA2 personal hotspots.
@@ -57,7 +63,19 @@ English summary: A curated, sanitized collection of scripts, patches, diagnostic
 
 1. `docs/DEVICE_PROFILE.md`
 2. `docs/FIX_STATUS.md`
-3. `docs/ROOT_DETECTION_AUDIT.md`
-4. `docs/MODULE_COMPATIBILITY.md`
-5. `docs/ADB_AUTH_DIALOG_ANALYSIS.md`
+3. `docs/HISTORY_TIMELINE.md`
+4. `docs/RESCUE_AND_BACKUPS.md`
+5. `docs/KERNEL_HASHES.md`
 6. `docs/KERNEL_MODIFICATIONS.md`
+7. `docs/BOOT_REBUILD_PLAN.md`
+8. `docs/ADB_INSTALL_AND_GUARDPROVIDER.md`
+9. `docs/ROOT_DETECTION_AUDIT.md`
+10. `docs/MODULE_COMPATIBILITY.md`
+11. `docs/ADB_AUTH_DIALOG_ANALYSIS.md`
+12. `docs/SOURCES.md`
+13. `docs/LOS17_BASELINE_AND_FIXES.md`
+14. `docs/LOS_MIUI_MODULES_LESSONS.md`
+15. `docs/M4_SUSFS_VERIFICATION.md`
+16. `docs/HEALTHD_VINTF_ROOT_CAUSE.md`
+17. `docs/EARLY_BOOT_DIAGNOSTIC_PROBES.md`
+18. `docs/USB_SELINUX_RECOVERY_LESSONS.md`
