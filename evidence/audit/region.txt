@@ -1,0 +1,158 @@
+---region-props-all---
+[gsm.operator.iso-country]: [cn,cn]
+[gsm.sim.operator.iso-country]: [cn,cn]
+[init.svc.hw_diag_server]: [running]
+[init.svc.hw_ueventd]: [running]
+[init.svc.miui-early-boot]: [stopped]
+[init.svc.miuibooster]: [running]
+[miui.usb.dialog]: [1]
+[persist.radio.nitz_hw_name]: []
+[persist.radio.nitz_hw_name1]: []
+[persist.sys.cota.carrier]: [XM]
+[persist.sys.enable_miui_booster]: [1]
+[persist.sys.hardcoder.name]: [miui_booster]
+[persist.sys.locale]: [zh-CN]
+[persist.sys.miuibooster.name]: [miui_booster]
+[ro.appsflyer.preinstall.path]: [/data/miui/pai/pre_install.appsflyer]
+[ro.boottime.hw_diag_server]: [99788846658]
+[ro.boottime.hw_ueventd]: [99910410524]
+[ro.boottime.miui-early-boot]: [99938573444]
+[ro.boottime.miuibooster]: [99977397458]
+[ro.build.host]: [c5-miui-ota-bd172.bj]
+[ro.carrier]: [unknown]
+[ro.confg.hw_appsbootversion]: [Chipset-msm8917 8.0.0.33(023N)_APPSBOOT]
+[ro.confg.hw_bootversion]: [System 8.0.0.072(005G)_BOOT]
+[ro.confg.hw_odmversion]: [Chipset-msm8917 8.0.0.33(023N)_ODM_ATOUM]
+[ro.confg.hw_sbl1version]: [Chipset-msm8917 8.0.0.33(023N)_SBL1]
+[ro.config.hw_RemindWifiToPdp]: [true]
+[ro.config.hw_cdma_proxy]: [true]
+[ro.config.hw_hiboard_enable]: [false]
+[ro.config.hw_low_ram]: [false]
+[ro.config.hw_navigationbar]: [true]
+[ro.config.hw_opta]: [999]
+[ro.config.hw_optb]: [156]
+[ro.config.hw_rcs_vendor]: [true]
+[ro.config.hw_rcs_vs_is]: [1]
+[ro.config.hw_smart_shrink]: [true]
+[ro.config.hw_voicerecord]: [true]
+[ro.config.hw_volte_icon_rule]: [1]
+[ro.cust.cdrom]: [/data/hw_init/version/region_comm/china/cdrom/autorun.iso]
+[ro.hw.country]: [cn]
+[ro.miui.build.region]: [global]
+[ro.miui.customized_clientid]: [2]
+[ro.miui.fixed_wifisuggest]: [1]
+[ro.miui.google.csp]: [true]
+[ro.miui.has_cust_partition]: [true]
+[ro.miui.has_handy_mode_sf]: [1]
+[ro.miui.has_real_blur]: [1]
+[ro.miui.pai.preinstall.path]: [/data/miui/pai/]
+[ro.miui.remove_uri_80_flag]: [1]
+[ro.miui.ui.version.code]: [10]
+[ro.miui.ui.version.name]: [V12]
+[ro.miui.version.code_time]: [1592150400]
+[ro.product.brand]: [Android]
+[ro.product.device]: [msm8937_64]
+[ro.product.locale]: [en-GB]
+[ro.product.locale.language]: [zh]
+[ro.product.locale.region]: [CN]
+[ro.product.manufacturer]: [Xiaomi]
+[ro.product.name]: [msm8937_64]
+[ro.ril.miui.imei0]: [<IMEI_REDACTED>]
+[ro.ril.miui.imei1]: [<IMEI_REDACTED>]
+[sys.miui.runtime.reboot]: [0]
+[sys.miui.shutdown.waittime]: [500]
+---region-settings---
+[global]
+Settings.Global.ENABLE_BLUETOOTH_RECORD=com.miui.mishare.connectivity#2026-12-25 21:49:50#开启蓝牙,
+carrier_app_names=com.google.android.apps.tycho:Google Fi
+carrier_app_whitelist=4C36AF4A5BDAD97C1F3D8B283416D244496C2AC5EAFE8226079EF6F676FD1859:com.google.android.apps.tycho
+miui_carrier_region=normal
+miui_current_version_branch=F
+miui_pre_version_miservice=12
+xiaoai_recognize_appblacklist={"xiaoai_recognize_appblacklist":["com.google.android.gsf","com.autonavi.minimap","tv.danmaku.bili","com.miui.home","com.android.thememanager","com.android.camera","com.android.incallui","com.android.systemui"]}
+[secure]
+SILENT_MODE_FOR_MIUI9=3
+assistant=com.miui.voiceassist/com.xiaomi.voiceassistant.AssistInteractionService
+com.miui.hybrid.accessory.NEXT_SCAN_TIME=1798349688037
+com.miui.hybrid.accessory.SCAN_INTERVAL=86400000
+com_miui_applicatinlock_use_fingerprint_state=2
+com_miui_applicationlock_fingerprint_upgrade=1
+enabled_notification_assistant=com.miui.notification/com.miui.notification.NotificationListener
+enabled_notification_listeners=com.mi.android.globalminusscreen/com.miui.analytics.internal.collection.MusicStateListener:com.miui.securitycenter/com.miui.gamebooster.service.NotificationListener
+freeform_timestamps=["{com.miui.notes=[1797861903895], org.localsend.localsend_app=[1798251231963], bin.mt.plus=[1798255866158, 1798296552116], com.resukisu.resukisu=[1797861630936], com.android.vending=[1798208606968], com.miui.gallery=[1797859427165, 1797861646650], com.xiaomi.market=[1798297016286, 1798297131073], com.android.chrome=[1798037221259]}"]
+key_is_in_miui_sos_mode=0
+miui_updater_enable=1
+privacy_status_com.miui.securitycenter=1
+sysui_qs_tiles=cell,bt,wifi,flashlight,autobrightness,mute,screenshot,airplane,screenlock,gps,rotation,scanner,night,quietmode,batterysaver,custom(com.miui.securitycenter/com.miui.superpower.notification.SuperPowerTileService),custom(com.milink.service/com.milink.ui.service.MiLinkTileService),custom(com.miui.mishare.connectivity/.tile.MiShareTileService),freeformhang,custom(com.follow.clash/.TileService),custom(com.miui.screenrecorder/.service.QuickService),vibrate,hotspot,custom(com.google.android.gms/.nearby.sharing.SharingTileService),custom(org.localsend.localsend_app/.QuickTileService),edit
+[system]
+com.miui.home.enable_share_progress_status=true
+com.xiaomi.market.lastRegion=CN
+lock_wallpaper_provider_authority=com.android.thememanager.set_lockwallpaper
+locked_apps=[{"u":0,"pkgs":[]},{"u":-100,"pkgs":["com.jeejen.family.miui"]}]
+mibridge_authorized_pkg_list=com.mi.testmibridge,com.miui.calculator.go,com.android.systemui,com.miui.personalassistant,com.android.settingslib.bluetooth
+miui_home_screen_cells_size=4x5
+miui_recents_privacy_thumbnail_blur=cn.com.cmbc.newmbank,com.mt.mtxx.mtxx,com.cebbank.mobile.cemb,com.benqu.wuta,com.gorgeous.lite,cn.com.spdb.mobilebank.per,vStudio.Android.Camera360,com.chinamworld.main,com.icbc,com.chinamworld.bocmbci,com.meitu.meiyancamera,com.bankcomm.Bankcomm,com.android.bankabc,com.android.camera,cmb.pb,com.ecitic.bank.mobile,com.campmobile.snowcamera,com.lemon.faceu
+miui_recents_show_mem_info=1
+miui_recents_show_recommend=0
+system_locales=zh-CN
+---prop-files---
+## /system/build.prop
+37:ro.build.host=c5-miui-ota-bd172.bj
+47:ro.product.locale=en-GB
+51:ro.miui.google.csp=true
+53:ro.miui.version.code_time=1592150400
+55:ro.miui.fixed_wifisuggest=1
+56:ro.miui.build.region=global
+57:ro.miui.ui.version.code=10
+58:ro.miui.ui.version.name=V12
+61:ro.miui.remove_uri_80_flag=1
+67:ro.miui.pm.movedtodata.apps=com.google.android.apps.photos,com.google.android.apps.docs,com.google.android.music,com.google.android.videos,com.google.android.apps.tachyon
+70:ro.miui.customized_clientid=2
+85:ro.product.manufacturer=Xiaomi
+90:sys.miui.shutdown.waittime=500
+96:ro.miui.has_real_blur=1
+97:ro.miui.has_handy_mode_sf=1
+## /vendor/build.prop
+17:ro.product.brand=Android
+18:ro.product.name=msm8937_64
+19:ro.product.device=msm8937_64
+26:# ro.build.product is obsolete; use ro.product.device
+## /vendor/default.prop
+## /system/etc/prop.default
+4:ro.miui.has_cust_partition=true
+5:ro.appsflyer.preinstall.path=/data/miui/pai/pre_install.appsflyer
+6:ro.miui.pai.preinstall.path=/data/miui/pai/
+78:ro.build.host=c5-miui-ota-bd172.bj
+86:ro.product.locale=en-GB
+88:ro.miui.google.csp=true
+90:ro.miui.version.code_time=1592150400
+92:ro.miui.fixed_wifisuggest=1
+93:ro.miui.build.region=global
+94:ro.miui.ui.version.code=10
+95:ro.miui.ui.version.name=V12
+98:ro.miui.remove_uri_80_flag=1
+104:ro.miui.pm.movedtodata.apps=com.google.android.apps.photos,com.google.android.apps.docs,com.google.android.music,com.google.android.videos,com.google.android.apps.tachyon
+107:ro.miui.customized_clientid=2
+121:ro.product.manufacturer=Xiaomi
+126:sys.miui.shutdown.waittime=500
+131:ro.miui.has_real_blur=1
+132:ro.miui.has_handy_mode_sf=1
+## /default.prop
+4:ro.miui.has_cust_partition=true
+5:ro.appsflyer.preinstall.path=/data/miui/pai/pre_install.appsflyer
+6:ro.miui.pai.preinstall.path=/data/miui/pai/
+78:ro.build.host=c5-miui-ota-bd172.bj
+86:ro.product.locale=en-GB
+88:ro.miui.google.csp=true
+90:ro.miui.version.code_time=1592150400
+92:ro.miui.fixed_wifisuggest=1
+93:ro.miui.build.region=global
+94:ro.miui.ui.version.code=10
+95:ro.miui.ui.version.name=V12
+98:ro.miui.remove_uri_80_flag=1
+104:ro.miui.pm.movedtodata.apps=com.google.android.apps.photos,com.google.android.apps.docs,com.google.android.music,com.google.android.videos,com.google.android.apps.tachyon
+107:ro.miui.customized_clientid=2
+121:ro.product.manufacturer=Xiaomi
+126:sys.miui.shutdown.waittime=500
+131:ro.miui.has_real_blur=1
+132:ro.miui.has_handy_mode_sf=1
