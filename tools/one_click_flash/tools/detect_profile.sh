@@ -10,6 +10,8 @@ PROFILE_DIR="$TMP/profiles"
 RO_MODEL=""
 RO_DEVICE=""
 RO_OEM=""
+RO_BUILD_ID=""
+RO_FINGERPRINT=""
 
 read_prop() {
     local key="$1"
@@ -28,12 +30,14 @@ RO_MODEL=$(read_prop ro.product.vendor.model)
 RO_DEVICE=$(read_prop ro.product.vendor.device)
 [ -n "$RO_DEVICE" ] || RO_DEVICE=$(read_prop ro.product.device)
 RO_OEM=$(read_prop ro.hw.oemName)
+RO_BUILD_ID=$(read_prop ro.build.display.id)
+RO_FINGERPRINT=$(read_prop ro.build.fingerprint)
 
 MEM_KB=$(awk '/MemTotal:/ {print $2; exit}' /proc/meminfo 2>/dev/null || echo 0)
 TOTAL=$(total_sectors)
 DATA_END_GB=$((TOTAL * 512 / 1024 / 1024 / 1024))
 
-log "detected model=$RO_MODEL device=$RO_DEVICE oem=$RO_OEM"
+log "detected model=$RO_MODEL device=$RO_DEVICE oem=$RO_OEM build_id=$RO_BUILD_ID"
 log "detected MemTotal=${MEM_KB}kB total_nand=${DATA_END_GB}GiB"
 
 FORCE_PROFILE=""
@@ -55,7 +59,24 @@ select_profile() {
             *) continue ;;
         esac
         if [ "$MEM_KB" -ge "$RAM_MIN_KB" ] && [ "$MEM_KB" -le "$RAM_MAX_KB" ]; then
-            if [ -z "$RO_MODEL" ] || echo "$RO_MODEL" | grep -q "$MODEL_MATCH"; then
+            local model_ok=0
+            local base_ok=0
+            if [ -n "$RO_MODEL" ] && [ -n "$MODEL_MATCH" ] && echo "$RO_MODEL" | grep -q "$MODEL_MATCH"; then
+                model_ok=1
+            fi
+            if [ -n "$OEM_MATCH" ] && echo "$RO_OEM" | grep -q "$OEM_MATCH"; then
+                base_ok=1
+            fi
+            if [ -n "$BUILD_MODEL_MATCH" ] && { echo "$RO_BUILD_ID" | grep -q "$BUILD_MODEL_MATCH" || echo "$RO_FINGERPRINT" | grep -q "$BUILD_MODEL_MATCH"; }; then
+                base_ok=1
+            fi
+            if [ -n "$FINGERPRINT_MATCH" ] && echo "$RO_FINGERPRINT" | grep -q "$FINGERPRINT_MATCH"; then
+                base_ok=1
+            fi
+            if [ "$model_ok" = "1" ] || [ "$base_ok" = "1" ]; then
+                if [ -n "$EXPECTED_TOTAL_SECTORS" ] && [ "$TOTAL" != "$EXPECTED_TOTAL_SECTORS" ]; then
+                    continue
+                fi
                 SELECTED_PROFILE="$PROFILE_ID"
                 return 0
             fi

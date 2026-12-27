@@ -45,7 +45,9 @@ if [ "$PACKAGE_MODE" = "FRAMEWORK_ONLY" ]; then
     die "this is a framework-only package; add verified images and change PACKAGE_MODE before flashing"
 fi
 
-[ -f "$MARK_DIR/CONFIRM_WIPE_DATA" ] || die "missing $MARK_DIR/CONFIRM_WIPE_DATA"
+if [ "$WIPE" = "YES" ]; then
+    [ -f "$MARK_DIR/CONFIRM_WIPE_DATA" ] || die "missing $MARK_DIR/CONFIRM_WIPE_DATA"
+fi
 
 if [ "$WIPE" = "YES" ] && [ "$EXPAND_SYSTEM" = "YES" ]; then
     sh "$TMP/tools/expand_system_4gib.sh"
