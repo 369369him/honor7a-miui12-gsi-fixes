@@ -15,6 +15,7 @@ Status legend: **Verified** = tested on device; **Workaround** = usable but not 
 | Xmsf invalid device ID warning | Verified | AppOps `READ_DEVICE_IDENTIFIERS=allow` for FindDevice; warning stays gone without disabling WarningActivity. |
 | DocumentsUI / file picker | Verified | AOSP DocumentsUI restored; generic `OPEN_DOCUMENT` / `GET_CONTENT` and FlClash file picker work. |
 | Early boot logd storm / P1 | Verified | p41 kernel patch returns `-ENOSYS` for unsupported ART membarrier 283/389 and allows `logd.klogd` to read `/proc/kmsg`. |
+| M3/M4 custom 3.18 SUSFS | Verified | V2 P0 4 features (23 PASS/0 FAIL) and V3 all 9 features (51 PASS/0 FAIL); later p41 lineage inherits this work plus sdfix/p1a. |
 | Diagnostic logging switch | Verified | `diag_logctl on/off/status/restart` gates early boot loggers. |
 | Camera | Workaround | MIUI camera relies on Xiaomi private vendor tag; Open Camera works for front/rear. |
 | Fingerprint | Known issue | HAL online, but Settings lacks `ChooseLockPattern` / `ChooseLockPassword`; cannot set lockscreen credential or enroll. |

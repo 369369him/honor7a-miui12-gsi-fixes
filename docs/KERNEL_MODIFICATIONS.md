@@ -29,7 +29,7 @@ Reasons:
 | Area | Change | Purpose |
 |---|---|---|
 | KernelSU / BakaSU | Built-in `v4.2.0-rc3`, `KSU_VERSION=35171` | Root manager integration for ReSukiSU. |
-| SUSFS P0 / M4 | Custom 3.18 compatibility layer (`v2_src/susfs`, `v3_src/susfs`, `m3_susfs_p0.py`, `m4_susfs_v3.py`) | Hide selected mount/map/proc/cmdline traces on a kernel that upstream SUSFS does not directly support. |
+| SUSFS P0 / M4 | Custom 3.18 compatibility layer (`tools/kernel/v2_susfs_compat`, `tools/kernel/v3_susfs_compat`, `m3_susfs_p0.py`, `m4_susfs_v3.py`) | V2 P0 4 features (23 PASS), V3 all 9 features (51 PASS); upstream SUSFS does not directly support 3.18. |
 | sdcardfs sdfix2/sdfix3 | Accept/ignore newer `default_normal`, `unshared_obb` enum/token/switch values | Allow MIUI 12 GSI storage/sdcardfs to coexist with EMUI8 vendor/kernel semantics. |
 | sdfix5 | Force SELinux `enforce` writes to remain Permissive in `selinuxfs.c` | Keep the GSI port bootable while vendor/framework SELinux policy is not fully compatible. |
 | p1a | Silence unsupported ART `membarrier` syscalls 283/389 in `traps.c`; allow `logd.klogd` to read `/proc/kmsg` in `printk.c` | Stop dmesg/logd CPU flood from old 3.18 kernel + Android 10 ART mismatch. See `tools/kernel/p1a_kernel.patch`. |
@@ -71,4 +71,4 @@ See `docs/SOURCES.md` for the full list. Key references:
 - hw8937 organization: https://github.com/hw8937
 - ATU-L21 same-SoC reference: https://github.com/Huawei-Y6-2018-ATU-L21
 
-The 3.18 SUSFS P0/M4 implementation here is a custom compatibility layer, **not** an upstream-supported 3.18 SUSFS release.
+The 3.18 SUSFS P0/M4 implementation here is a custom compatibility layer, **not** an upstream-supported 3.18 SUSFS release. See `docs/M4_SUSFS_VERIFICATION.md` for feature list and verification results.
