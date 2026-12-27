@@ -1,0 +1,473 @@
+12-27 11:52:14.787 28993 28993 I SecurityCheck: Runtime pointer range OK: label=JavaVM.DetachCurrentThread addr=0x79c214ce70 map=0x79c1f04000-0x79c238f000 perms=--xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:14.787 28993 28993 I SecurityCheck: Runtime pointer OK: label=JavaVM.DetachCurrentThread addr=0x79c214ce70 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:14.790 28993 28993 I SecurityCheck: Live code hash OK: hash=0xc5e8e637f0b17405 range=0x795a39a000-0x795a3bc000 size=139264
+12-27 11:52:14.790 28993 28993 I SecurityCheck: runFastChecksInternal end: elapsed_ms=781 score=18 verdict=BLOCK
+12-27 11:52:14.790 28993 28993 I SecurityCheck: [manual_fast_cached_deep] SCORE=23 VERDICT=BLOCK
+12-27 11:52:14.790 28993 28993 I SecurityCheck: [manual_fast_cached_deep] ROOT_PATHS=CLEAN ROOT_MOUNTS=CLEAN DEADBEEF_PROBE=CLEAN KERNELSU_SUPERCALL=DETECTED SELINUX_INCONSISTENCY=CLEAN KERNELSU_PROBE=DETECTED MAPS_ARTIFACTS=CLEAN MAPS_FILTERED=CLEAN PROC_VIEW_MISMATCH=CLEAN SMAPS_CONSISTENCY=CLEAN SUSPICIOUS_MAPS=DETECTED
+12-27 11:52:14.790 28993 28993 I SecurityCheck: [manual_fast_cached_deep] DEBUGGER=CLEAN THREADS=CLEAN FDS=CLEAN LINKER_INLINE=CLEAN GOT_PLT=CLEAN
+12-27 11:52:14.790 28993 28993 I SecurityCheck: [manual_fast_cached_deep] USB_DEBUGGING=DETECTED BOOTLOADER_UNLOCKED=DETECTED BUILD_PROPS=DETECTED KERNEL_IDENTITY=CLEAN
+12-27 11:52:14.791 28993 28993 I SecurityCheck: [manual_fast_cached_deep] JNI_TABLE=CLEAN JVM_TABLE=CLEAN MODULES=CLEAN SELF_BREAKPOINTS=CLEAN
+12-27 11:52:14.791 28993 28993 I SecurityCheck: [manual_fast_cached_deep] ART_BRIDGE_CLASSES=CLEAN ART_STACK=CLEAN ART_CLASSLOADER=CLEAN ART_DEX_MAPS=CLEAN
+12-27 11:52:14.791 28993 28993 I SecurityCheck: [manual_fast_cached_deep] PACKAGE_RISK=CLEAN PACKAGE_INCONSISTENCY=CLEAN LOCATION_ENVIRONMENT=CLEAN FRAMEWORK_RUNTIME=CLEAN
+12-27 11:52:14.791 28993 28993 I SecurityCheck: [manual_fast_cached_deep] DISK_PUBLIC_ARTIFACTS=CLEAN DISK_ROOT_ARTIFACTS=DETECTED DISK_ZIP_MODULES=CLEAN DISK_APK_RISK=CLEAN
+12-27 11:52:14.791 28993 28993 I SecurityCheck: [manual_fast_cached_deep] SUSPICIOUS_PROCESS=CLEAN PROCESS_SCORE=0 SUSPICIOUS_PORTS=CLEAN PORT_SCORE=0
+12-27 11:52:14.791 28993 28993 I SecurityCheck: [manual_fast_cached_deep] ROOT_ASSISTED_ASYNC=UNAVAILABLE ROOT_ASSISTED_ROOT_VIEW=CLEAN ROOT_ASSISTED_MODULES=CLEAN ROOT_ASSISTED_PROCESS=CLEAN ROOT_ASSISTED_PORTS=CLEAN ROOT_VIEW_DELTA=CLEAN ROOT_ASSIST_SCORE=0
+12-27 11:52:14.791 28993 28993 I SecurityCheck: [manual_fast_cached_deep] EMULATOR=CLEAN MEMORY_LIVE=CLEAN MEMORY_DISK=CLEAN
+12-27 11:52:14.791 28993 28993 I SecurityCheck: [manual_fast_cached_deep] Deep fields are cached age_ms=2368
+12-27 11:52:15.989 28993 28993 I SecurityCheck: runFastChecksInternal begin: env=0x7a480dfe00
+12-27 11:52:16.012 28993 28993 I SecurityCheck: SELinux text views agree: label=attr/current value=u:r:untrusted_app:s0:c214,c256,c512,c768
+12-27 11:52:16.012 28993 28993 I SecurityCheck: SELinux text views agree: label=attr/prev value=u:r:init:s0
+12-27 11:52:16.012 28993 28993 I SecurityCheck: SELinux text views agree: label=thread-attr/current value=u:r:untrusted_app:s0:c214,c256,c512,c768
+12-27 11:52:16.013 28993 28993 I SecurityCheck: SELinux text views agree: label=selinuxfs/enforce value=0
+12-27 11:52:16.013 28993 28993 I SecurityCheck: SELinux status snapshot: version=1 sequence=0 enforcing=0 policyload=0 deny_unknown=1
+12-27 11:52:16.014 28993 28993 I SecurityCheck: SELinux view consistency summary: suspicious=0
+12-27 11:52:16.583 28993 28993 I SecurityCheck: Unknown executable memfd mapping found
+12-27 11:52:16.583 28993 28993 I SecurityCheck: unknown executable memfd: range=0xa0128000-0xa2128000 size=33554432 perms=r-xs offset=0x2000000 path=/memfd:/jit-cache (deleted)
+12-27 11:52:16.583 28993 28993 I SecurityCheck: Debugger status clean: TracerPid=0
+12-27 11:52:16.595 28993 28993 I SecurityCheck: Symbol owner OK: name=fopen addr=0x7a44f60b60 owner=/system/lib64/libc.so symbol=fopen64 expected=libc.so
+12-27 11:52:16.595 28993 28993 I SecurityCheck: Symbol owner OK: name=read addr=0x7a44f53f90 owner=/system/lib64/libc.so symbol=read expected=libc.so
+12-27 11:52:16.595 28993 28993 I SecurityCheck: Symbol owner OK: name=open addr=0x7a44f0f1f0 owner=/system/lib64/libc.so symbol=open64 expected=libc.so
+12-27 11:52:16.595 28993 28993 I SecurityCheck: Symbol owner OK: name=openat addr=0x7a44f0f390 owner=/system/lib64/libc.so symbol=openat64 expected=libc.so
+12-27 11:52:16.595 28993 28993 I SecurityCheck: Symbol owner OK: name=access addr=0x7a44f05288 owner=/system/lib64/libc.so symbol=access expected=libc.so
+12-27 11:52:16.595 28993 28993 I SecurityCheck: Symbol owner OK: name=stat addr=0x7a44f12910 owner=/system/lib64/libc.so symbol=stat64 expected=libc.so
+12-27 11:52:16.595 28993 28993 I SecurityCheck: Symbol owner OK: name=fstat addr=0x7a44f537f0 owner=/system/lib64/libc.so symbol=fstat expected=libc.so
+12-27 11:52:16.596 28993 28993 I SecurityCheck: Symbol owner OK: name=readlink addr=0x7a44f108c8 owner=/system/lib64/libc.so symbol=readlink expected=libc.so
+12-27 11:52:16.596 28993 28993 I SecurityCheck: Symbol owner OK: name=mmap addr=0x7a44f53d30 owner=/system/lib64/libc.so symbol=mmap64 expected=libc.so
+12-27 11:52:16.596 28993 28993 I SecurityCheck: Symbol owner OK: name=mprotect addr=0x7a44f53d70 owner=/system/lib64/libc.so symbol=mprotect expected=libc.so
+12-27 11:52:16.596 28993 28993 I SecurityCheck: Symbol owner OK: name=pthread_create addr=0x7a44f684c0 owner=/system/lib64/libc.so symbol=pthread_create expected=libc.so
+12-27 11:52:16.596 28993 28993 I SecurityCheck: Symbol owner OK: name=dlopen addr=0x7a4746b014 owner=/system/lib64/libdl.so symbol=dlopen expected=libdl.so
+12-27 11:52:16.596 28993 28993 I SecurityCheck: Symbol owner OK: name=dlsym addr=0x7a4746b040 owner=/system/lib64/libdl.so symbol=dlsym expected=libdl.so
+12-27 11:52:16.596 28993 28993 I SecurityCheck: Symbol owner OK: name=android_dlopen_ext addr=0x7a4746b0ac owner=/system/lib64/libdl.so symbol=android_dlopen_ext expected=libdl.so
+12-27 11:52:16.596 28993 28993 I SecurityCheck: Resolved critical native symbols: count=14 fopen=0x7a44f60b60 read=0x7a44f53f90 open=0x7a44f0f1f0 openat=0x7a44f0f390 access=0x7a44f05288 stat=0x7a44f12910 fstat=0x7a44f537f0 readlink=0x7a44f108c8 mmap=0x7a44f53d30 mprotect=0x7a44f53d70 pthread_create=0x7a44f684c0 dlopen=0x7a4746b014 dlsym=0x7a4746b040 android_dlopen_ext=0x7a4746b0ac 
+12-27 11:52:16.596 28993 28993 I SecurityCheck: USB debugging signal: adbd service active: init.svc.adbd=running
+12-27 11:52:16.596 28993 28993 I SecurityCheck: USB debugging signal: USB config contains adb: sys.usb.config=mtp,adb
+12-27 11:52:16.596 28993 28993 I SecurityCheck: USB debugging signal: USB config contains adb: sys.usb.state=mtp,adb
+12-27 11:52:16.596 28993 28993 I SecurityCheck: USB debugging signal: USB config contains adb: persist.sys.usb.config=hisuite,mtp,mass_storage,adb,hdb
+12-27 11:52:16.596 28993 28993 I SecurityCheck: Bootloader prop snapshot begin
+12-27 11:52:16.597 28993 28993 I SecurityCheck: bootloader prop: ro.boot.flash.locked=0
+12-27 11:52:16.597 28993 28993 I SecurityCheck: bootloader prop: ro.boot.vbmeta.device_state=<unset>
+12-27 11:52:16.597 28993 28993 I SecurityCheck: bootloader prop: ro.boot.verifiedbootstate=orange
+12-27 11:52:16.597 28993 28993 I SecurityCheck: bootloader prop: ro.boot.veritymode=enforcing
+12-27 11:52:16.597 28993 28993 I SecurityCheck: bootloader prop: ro.boot.warranty_bit=<unset>
+12-27 11:52:16.597 28993 28993 I SecurityCheck: bootloader prop: ro.warranty_bit=<unset>
+12-27 11:52:16.597 28993 28993 I SecurityCheck: Bootloader signal: flash lock weak: ro.boot.flash.locked=0
+12-27 11:52:16.597 28993 28993 I SecurityCheck: Bootloader signal: verified boot not green: ro.boot.verifiedbootstate=orange
+12-27 11:52:16.597 28993 28993 I SecurityCheck: Build/security prop snapshot begin
+12-27 11:52:16.597 28993 28993 I SecurityCheck: build prop: ro.secure=1
+12-27 11:52:16.597 28993 28993 I SecurityCheck: build prop: ro.debuggable=1
+12-27 11:52:16.597 28993 28993 I SecurityCheck: build prop: ro.adb.secure=0
+12-27 11:52:16.597 28993 28993 I SecurityCheck: build prop: ro.build.tags=release-keys
+12-27 11:52:16.597 28993 28993 I SecurityCheck: build prop: ro.build.type=userdebug
+12-27 11:52:16.597 28993 28993 I SecurityCheck: build prop: ro.boot.selinux=permissive
+12-27 11:52:16.597 28993 28993 I SecurityCheck: Build prop signal: ro.debuggable=1
+12-27 11:52:16.597 28993 28993 I SecurityCheck: Build prop signal: ro.adb.secure=0
+12-27 11:52:16.597 28993 28993 I SecurityCheck: Build prop signal: build type debug: ro.build.type=userdebug
+12-27 11:52:16.598 28993 28993 I SecurityCheck: Build prop signal: SELinux permissive: ro.boot.selinux=permissive
+12-27 11:52:16.598 28993 28993 I SecurityCheck: uname snapshot: sysname=Linux release=3.18.66-g966d209 version=#1 SMP PREEMPT Wed Dec 5 21:36:33 CST 2018 machine=aarch64
+12-27 11:52:16.598 28993 28993 I SecurityCheck: kernel osrelease=3.18.66-g966d209
+12-27 11:52:16.598 28993 28993 I SecurityCheck: kernel version=#1 SMP PREEMPT Wed Dec 5 21:36:33 CST 2018
+12-27 11:52:16.598 28993 28993 I SecurityCheck: JNI table address: env=0x7a480dfe00 table=0x79c239eef0
+12-27 11:52:16.616 28993 28993 I SecurityCheck: Runtime pointer range OK: label=JNI.NewStringUTF addr=0x79c2134ad0 map=0x79c1f04000-0x79c238f000 perms=--xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:16.616 28993 28993 I SecurityCheck: Runtime pointer OK: label=JNI.NewStringUTF addr=0x79c2134ad0 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:16.635 28993 28993 I SecurityCheck: Runtime pointer range OK: label=JNI.GetMethodID addr=0x79c2130a88 map=0x79c1f04000-0x79c238f000 perms=--xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:16.635 28993 28993 I SecurityCheck: Runtime pointer OK: label=JNI.GetMethodID addr=0x79c2130a88 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:16.653 28993 28993 I SecurityCheck: Runtime pointer range OK: label=JNI.CallVoidMethod addr=0x79c2131718 map=0x79c1f04000-0x79c238f000 perms=--xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:16.653 28993 28993 I SecurityCheck: Runtime pointer OK: label=JNI.CallVoidMethod addr=0x79c2131718 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:16.671 28993 28993 I SecurityCheck: Runtime pointer range OK: label=JNI.GetObjectClass addr=0x79c212fb20 map=0x79c1f04000-0x79c238f000 perms=--xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:16.672 28993 28993 I SecurityCheck: Runtime pointer OK: label=JNI.GetObjectClass addr=0x79c212fb20 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:16.690 28993 28993 I SecurityCheck: Runtime pointer range OK: label=JNI.DeleteLocalRef addr=0x79c212d208 map=0x79c1f04000-0x79c238f000 perms=--xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:16.690 28993 28993 I SecurityCheck: Runtime pointer OK: label=JNI.DeleteLocalRef addr=0x79c212d208 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:16.708 28993 28993 I SecurityCheck: Runtime pointer range OK: label=JNI.GetStringUTFChars addr=0x79c2135a38 map=0x79c1f04000-0x79c238f000 perms=--xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:16.708 28993 28993 I SecurityCheck: Runtime pointer OK: label=JNI.GetStringUTFChars addr=0x79c2135a38 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:16.708 28993 28993 I SecurityCheck: JavaVM table address: vm=0x7a480f0380 table=0x79c239eeb0
+12-27 11:52:16.727 28993 28993 I SecurityCheck: Runtime pointer range OK: label=JavaVM.GetEnv addr=0x79c214cf38 map=0x79c1f04000-0x79c238f000 perms=--xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:16.727 28993 28993 I SecurityCheck: Runtime pointer OK: label=JavaVM.GetEnv addr=0x79c214cf38 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:16.745 28993 28993 I SecurityCheck: Runtime pointer range OK: label=JavaVM.AttachCurrentThread addr=0x79c214cd98 map=0x79c1f04000-0x79c238f000 perms=--xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:16.745 28993 28993 I SecurityCheck: Runtime pointer OK: label=JavaVM.AttachCurrentThread addr=0x79c214cd98 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:16.763 28993 28993 I SecurityCheck: Runtime pointer range OK: label=JavaVM.DetachCurrentThread addr=0x79c214ce70 map=0x79c1f04000-0x79c238f000 perms=--xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:16.763 28993 28993 I SecurityCheck: Runtime pointer OK: label=JavaVM.DetachCurrentThread addr=0x79c214ce70 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:16.767 28993 28993 I SecurityCheck: Live code hash OK: hash=0xc5e8e637f0b17405 range=0x795a39a000-0x795a3bc000 size=139264
+12-27 11:52:16.767 28993 28993 I SecurityCheck: runFastChecksInternal end: elapsed_ms=778 score=18 verdict=BLOCK
+12-27 11:52:16.767 28993 28993 I SecurityCheck: [manual_fast_cached_deep] SCORE=23 VERDICT=BLOCK
+12-27 11:52:16.767 28993 28993 I SecurityCheck: [manual_fast_cached_deep] ROOT_PATHS=CLEAN ROOT_MOUNTS=CLEAN DEADBEEF_PROBE=CLEAN KERNELSU_SUPERCALL=DETECTED SELINUX_INCONSISTENCY=CLEAN KERNELSU_PROBE=DETECTED MAPS_ARTIFACTS=CLEAN MAPS_FILTERED=CLEAN PROC_VIEW_MISMATCH=CLEAN SMAPS_CONSISTENCY=CLEAN SUSPICIOUS_MAPS=DETECTED
+12-27 11:52:16.767 28993 28993 I SecurityCheck: [manual_fast_cached_deep] DEBUGGER=CLEAN THREADS=CLEAN FDS=CLEAN LINKER_INLINE=CLEAN GOT_PLT=CLEAN
+12-27 11:52:16.767 28993 28993 I SecurityCheck: [manual_fast_cached_deep] USB_DEBUGGING=DETECTED BOOTLOADER_UNLOCKED=DETECTED BUILD_PROPS=DETECTED KERNEL_IDENTITY=CLEAN
+12-27 11:52:16.767 28993 28993 I SecurityCheck: [manual_fast_cached_deep] JNI_TABLE=CLEAN JVM_TABLE=CLEAN MODULES=CLEAN SELF_BREAKPOINTS=CLEAN
+12-27 11:52:16.767 28993 28993 I SecurityCheck: [manual_fast_cached_deep] ART_BRIDGE_CLASSES=CLEAN ART_STACK=CLEAN ART_CLASSLOADER=CLEAN ART_DEX_MAPS=CLEAN
+12-27 11:52:16.767 28993 28993 I SecurityCheck: [manual_fast_cached_deep] PACKAGE_RISK=CLEAN PACKAGE_INCONSISTENCY=CLEAN LOCATION_ENVIRONMENT=CLEAN FRAMEWORK_RUNTIME=CLEAN
+12-27 11:52:16.767 28993 28993 I SecurityCheck: [manual_fast_cached_deep] DISK_PUBLIC_ARTIFACTS=CLEAN DISK_ROOT_ARTIFACTS=DETECTED DISK_ZIP_MODULES=CLEAN DISK_APK_RISK=CLEAN
+12-27 11:52:16.767 28993 28993 I SecurityCheck: [manual_fast_cached_deep] SUSPICIOUS_PROCESS=CLEAN PROCESS_SCORE=0 SUSPICIOUS_PORTS=CLEAN PORT_SCORE=0
+12-27 11:52:16.767 28993 28993 I SecurityCheck: [manual_fast_cached_deep] ROOT_ASSISTED_ASYNC=UNAVAILABLE ROOT_ASSISTED_ROOT_VIEW=CLEAN ROOT_ASSISTED_MODULES=CLEAN ROOT_ASSISTED_PROCESS=CLEAN ROOT_ASSISTED_PORTS=CLEAN ROOT_VIEW_DELTA=CLEAN ROOT_ASSIST_SCORE=0
+12-27 11:52:16.767 28993 28993 I SecurityCheck: [manual_fast_cached_deep] EMULATOR=CLEAN MEMORY_LIVE=CLEAN MEMORY_DISK=CLEAN
+12-27 11:52:16.767 28993 28993 I SecurityCheck: [manual_fast_cached_deep] Deep fields are cached age_ms=4345
+12-27 11:52:17.819 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JNI.GetStringUTFChars addr=0x79c2135a38 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:17.819 29036 29056 I SecurityCheck: Runtime pointer OK: label=JNI.GetStringUTFChars addr=0x79c2135a38 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:17.819 29036 29056 I SecurityCheck: JavaVM table address: vm=0x7a480f0380 table=0x79c239eeb0
+12-27 11:52:17.832 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JavaVM.GetEnv addr=0x79c214cf38 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:17.832 29036 29056 I SecurityCheck: Runtime pointer OK: label=JavaVM.GetEnv addr=0x79c214cf38 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:17.846 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JavaVM.AttachCurrentThread addr=0x79c214cd98 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:17.846 29036 29056 I SecurityCheck: Runtime pointer OK: label=JavaVM.AttachCurrentThread addr=0x79c214cd98 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:17.859 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JavaVM.DetachCurrentThread addr=0x79c214ce70 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:17.859 29036 29056 I SecurityCheck: Runtime pointer OK: label=JavaVM.DetachCurrentThread addr=0x79c214ce70 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:17.862 29036 29056 I SecurityCheck: Live code hash OK: hash=0xc5e8e637f0b17405 range=0x795b452000-0x795b474000 size=139264
+12-27 11:52:17.862 29036 29056 I SecurityCheck: runFastChecksInternal end: elapsed_ms=593 score=18 verdict=BLOCK
+12-27 11:52:17.862 29036 29056 I SecurityCheck: [manual_fast_cached_deep] SCORE=23 VERDICT=BLOCK
+12-27 11:52:17.862 29036 29056 I SecurityCheck: [manual_fast_cached_deep] ROOT_PATHS=CLEAN ROOT_MOUNTS=CLEAN DEADBEEF_PROBE=CLEAN KERNELSU_SUPERCALL=DETECTED SELINUX_INCONSISTENCY=CLEAN KERNELSU_PROBE=DETECTED MAPS_ARTIFACTS=CLEAN MAPS_FILTERED=CLEAN PROC_VIEW_MISMATCH=CLEAN SMAPS_CONSISTENCY=CLEAN SUSPICIOUS_MAPS=DETECTED
+12-27 11:52:17.862 29036 29056 I SecurityCheck: [manual_fast_cached_deep] DEBUGGER=CLEAN THREADS=CLEAN FDS=CLEAN LINKER_INLINE=CLEAN GOT_PLT=CLEAN
+12-27 11:52:17.862 29036 29056 I SecurityCheck: [manual_fast_cached_deep] USB_DEBUGGING=DETECTED BOOTLOADER_UNLOCKED=DETECTED BUILD_PROPS=DETECTED KERNEL_IDENTITY=CLEAN
+12-27 11:52:17.862 29036 29056 I SecurityCheck: [manual_fast_cached_deep] JNI_TABLE=CLEAN JVM_TABLE=CLEAN MODULES=CLEAN SELF_BREAKPOINTS=CLEAN
+12-27 11:52:17.862 29036 29056 I SecurityCheck: [manual_fast_cached_deep] ART_BRIDGE_CLASSES=CLEAN ART_STACK=CLEAN ART_CLASSLOADER=CLEAN ART_DEX_MAPS=CLEAN
+12-27 11:52:17.862 29036 29056 I SecurityCheck: [manual_fast_cached_deep] PACKAGE_RISK=CLEAN PACKAGE_INCONSISTENCY=CLEAN LOCATION_ENVIRONMENT=CLEAN FRAMEWORK_RUNTIME=CLEAN
+12-27 11:52:17.862 29036 29056 I SecurityCheck: [manual_fast_cached_deep] DISK_PUBLIC_ARTIFACTS=CLEAN DISK_ROOT_ARTIFACTS=DETECTED DISK_ZIP_MODULES=CLEAN DISK_APK_RISK=CLEAN
+12-27 11:52:17.862 29036 29056 I SecurityCheck: [manual_fast_cached_deep] SUSPICIOUS_PROCESS=CLEAN PROCESS_SCORE=0 SUSPICIOUS_PORTS=CLEAN PORT_SCORE=0
+12-27 11:52:17.862 29036 29056 I SecurityCheck: [manual_fast_cached_deep] ROOT_ASSISTED_ASYNC=UNAVAILABLE ROOT_ASSISTED_ROOT_VIEW=CLEAN ROOT_ASSISTED_MODULES=CLEAN ROOT_ASSISTED_PROCESS=CLEAN ROOT_ASSISTED_PORTS=CLEAN ROOT_VIEW_DELTA=CLEAN ROOT_ASSIST_SCORE=0
+12-27 11:52:17.862 29036 29056 I SecurityCheck: [manual_fast_cached_deep] EMULATOR=CLEAN MEMORY_LIVE=CLEAN MEMORY_DISK=CLEAN
+12-27 11:52:17.862 29036 29056 I SecurityCheck: [manual_fast_cached_deep] Deep fields are cached age_ms=4592
+12-27 11:52:17.869 29036 29056 I SecurityCheck: runFastChecksInternal begin: env=0x79b08c9580
+12-27 11:52:17.886 29036 29056 I SecurityCheck: SELinux text views agree: label=attr/current value=u:r:isolated_app:s0:c512,c768
+12-27 11:52:17.886 29036 29056 I SecurityCheck: SELinux text views agree: label=attr/prev value=u:r:init:s0
+12-27 11:52:17.886 29036 29056 I SecurityCheck: SELinux text views agree: label=thread-attr/current value=u:r:isolated_app:s0:c512,c768
+12-27 11:52:17.886 29036 29056 I SecurityCheck: SELinux text views agree: label=selinuxfs/enforce value=0
+12-27 11:52:17.887 29036 29056 I SecurityCheck: SELinux status snapshot: version=1 sequence=0 enforcing=0 policyload=0 deny_unknown=1
+12-27 11:52:17.887 29036 29056 I SecurityCheck: SELinux view consistency summary: suspicious=0
+12-27 11:52:18.216 28993 28993 I SecurityCheck: runFastChecksInternal begin: env=0x7a480dfe00
+12-27 11:52:18.239 28993 28993 I SecurityCheck: SELinux text views agree: label=attr/current value=u:r:untrusted_app:s0:c214,c256,c512,c768
+12-27 11:52:18.239 28993 28993 I SecurityCheck: SELinux text views agree: label=attr/prev value=u:r:init:s0
+12-27 11:52:18.239 28993 28993 I SecurityCheck: SELinux text views agree: label=thread-attr/current value=u:r:untrusted_app:s0:c214,c256,c512,c768
+12-27 11:52:18.239 28993 28993 I SecurityCheck: SELinux text views agree: label=selinuxfs/enforce value=0
+12-27 11:52:18.240 28993 28993 I SecurityCheck: SELinux status snapshot: version=1 sequence=0 enforcing=0 policyload=0 deny_unknown=1
+12-27 11:52:18.240 28993 28993 I SecurityCheck: SELinux view consistency summary: suspicious=0
+12-27 11:52:18.312 29036 29056 I SecurityCheck: Unknown executable memfd mapping found
+12-27 11:52:18.312 29036 29056 I SecurityCheck: unknown executable memfd: range=0xa0128000-0xa2128000 size=33554432 perms=r-xs offset=0x2000000 path=/memfd:/jit-cache (deleted)
+12-27 11:52:18.312 29036 29056 I SecurityCheck: Debugger status clean: TracerPid=0
+12-27 11:52:18.320 29036 29056 I SecurityCheck: Symbol owner OK: name=fopen addr=0x7a44f60b60 owner=/system/lib64/libc.so symbol=fopen64 expected=libc.so
+12-27 11:52:18.320 29036 29056 I SecurityCheck: Symbol owner OK: name=read addr=0x7a44f53f90 owner=/system/lib64/libc.so symbol=read expected=libc.so
+12-27 11:52:18.321 29036 29056 I SecurityCheck: Symbol owner OK: name=open addr=0x7a44f0f1f0 owner=/system/lib64/libc.so symbol=open64 expected=libc.so
+12-27 11:52:18.321 29036 29056 I SecurityCheck: Symbol owner OK: name=openat addr=0x7a44f0f390 owner=/system/lib64/libc.so symbol=openat64 expected=libc.so
+12-27 11:52:18.321 29036 29056 I SecurityCheck: Symbol owner OK: name=access addr=0x7a44f05288 owner=/system/lib64/libc.so symbol=access expected=libc.so
+12-27 11:52:18.321 29036 29056 I SecurityCheck: Symbol owner OK: name=stat addr=0x7a44f12910 owner=/system/lib64/libc.so symbol=stat64 expected=libc.so
+12-27 11:52:18.321 29036 29056 I SecurityCheck: Symbol owner OK: name=fstat addr=0x7a44f537f0 owner=/system/lib64/libc.so symbol=fstat expected=libc.so
+12-27 11:52:18.321 29036 29056 I SecurityCheck: Symbol owner OK: name=readlink addr=0x7a44f108c8 owner=/system/lib64/libc.so symbol=readlink expected=libc.so
+12-27 11:52:18.321 29036 29056 I SecurityCheck: Symbol owner OK: name=mmap addr=0x7a44f53d30 owner=/system/lib64/libc.so symbol=mmap64 expected=libc.so
+12-27 11:52:18.321 29036 29056 I SecurityCheck: Symbol owner OK: name=mprotect addr=0x7a44f53d70 owner=/system/lib64/libc.so symbol=mprotect expected=libc.so
+12-27 11:52:18.321 29036 29056 I SecurityCheck: Symbol owner OK: name=pthread_create addr=0x7a44f684c0 owner=/system/lib64/libc.so symbol=pthread_create expected=libc.so
+12-27 11:52:18.321 29036 29056 I SecurityCheck: Symbol owner OK: name=dlopen addr=0x7a4746b014 owner=/system/lib64/libdl.so symbol=dlopen expected=libdl.so
+12-27 11:52:18.321 29036 29056 I SecurityCheck: Symbol owner OK: name=dlsym addr=0x7a4746b040 owner=/system/lib64/libdl.so symbol=dlsym expected=libdl.so
+12-27 11:52:18.321 29036 29056 I SecurityCheck: Symbol owner OK: name=android_dlopen_ext addr=0x7a4746b0ac owner=/system/lib64/libdl.so symbol=android_dlopen_ext expected=libdl.so
+12-27 11:52:18.321 29036 29056 I SecurityCheck: Resolved critical native symbols: count=14 fopen=0x7a44f60b60 read=0x7a44f53f90 open=0x7a44f0f1f0 openat=0x7a44f0f390 access=0x7a44f05288 stat=0x7a44f12910 fstat=0x7a44f537f0 readlink=0x7a44f108c8 mmap=0x7a44f53d30 mprotect=0x7a44f53d70 pthread_create=0x7a44f684c0 dlopen=0x7a4746b014 dlsym=0x7a4746b040 android_dlopen_ext=0x7a4746b0ac 
+12-27 11:52:18.321 29036 29056 I SecurityCheck: USB debugging signal: adbd service active: init.svc.adbd=running
+12-27 11:52:18.322 29036 29056 I SecurityCheck: USB debugging signal: USB config contains adb: sys.usb.config=mtp,adb
+12-27 11:52:18.322 29036 29056 I SecurityCheck: USB debugging signal: USB config contains adb: sys.usb.state=mtp,adb
+12-27 11:52:18.322 29036 29056 I SecurityCheck: USB debugging signal: USB config contains adb: persist.sys.usb.config=hisuite,mtp,mass_storage,adb,hdb
+12-27 11:52:18.322 29036 29056 I SecurityCheck: Bootloader prop snapshot begin
+12-27 11:52:18.322 29036 29056 I SecurityCheck: bootloader prop: ro.boot.flash.locked=0
+12-27 11:52:18.322 29036 29056 I SecurityCheck: bootloader prop: ro.boot.vbmeta.device_state=<unset>
+12-27 11:52:18.322 29036 29056 I SecurityCheck: bootloader prop: ro.boot.verifiedbootstate=orange
+12-27 11:52:18.322 29036 29056 I SecurityCheck: bootloader prop: ro.boot.veritymode=enforcing
+12-27 11:52:18.322 29036 29056 I SecurityCheck: bootloader prop: ro.boot.warranty_bit=<unset>
+12-27 11:52:18.322 29036 29056 I SecurityCheck: bootloader prop: ro.warranty_bit=<unset>
+12-27 11:52:18.322 29036 29056 I SecurityCheck: Bootloader signal: flash lock weak: ro.boot.flash.locked=0
+12-27 11:52:18.322 29036 29056 I SecurityCheck: Bootloader signal: verified boot not green: ro.boot.verifiedbootstate=orange
+12-27 11:52:18.322 29036 29056 I SecurityCheck: Build/security prop snapshot begin
+12-27 11:52:18.322 29036 29056 I SecurityCheck: build prop: ro.secure=1
+12-27 11:52:18.322 29036 29056 I SecurityCheck: build prop: ro.debuggable=1
+12-27 11:52:18.322 29036 29056 I SecurityCheck: build prop: ro.adb.secure=0
+12-27 11:52:18.322 29036 29056 I SecurityCheck: build prop: ro.build.tags=release-keys
+12-27 11:52:18.322 29036 29056 I SecurityCheck: build prop: ro.build.type=userdebug
+12-27 11:52:18.322 29036 29056 I SecurityCheck: build prop: ro.boot.selinux=permissive
+12-27 11:52:18.322 29036 29056 I SecurityCheck: Build prop signal: ro.debuggable=1
+12-27 11:52:18.322 29036 29056 I SecurityCheck: Build prop signal: ro.adb.secure=0
+12-27 11:52:18.322 29036 29056 I SecurityCheck: Build prop signal: build type debug: ro.build.type=userdebug
+12-27 11:52:18.322 29036 29056 I SecurityCheck: Build prop signal: SELinux permissive: ro.boot.selinux=permissive
+12-27 11:52:18.323 29036 29056 I SecurityCheck: uname snapshot: sysname=Linux release=3.18.66-g966d209 version=#1 SMP PREEMPT Wed Dec 5 21:36:33 CST 2018 machine=aarch64
+12-27 11:52:18.323 29036 29056 I SecurityCheck: kernel osrelease=3.18.66-g966d209
+12-27 11:52:18.323 29036 29056 I SecurityCheck: kernel version=#1 SMP PREEMPT Wed Dec 5 21:36:33 CST 2018
+12-27 11:52:18.323 29036 29056 I SecurityCheck: JNI table address: env=0x79b08c9580 table=0x79c239eef0
+12-27 11:52:18.336 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JNI.NewStringUTF addr=0x79c2134ad0 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:18.336 29036 29056 I SecurityCheck: Runtime pointer OK: label=JNI.NewStringUTF addr=0x79c2134ad0 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:18.350 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JNI.GetMethodID addr=0x79c2130a88 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:18.350 29036 29056 I SecurityCheck: Runtime pointer OK: label=JNI.GetMethodID addr=0x79c2130a88 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:18.363 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JNI.CallVoidMethod addr=0x79c2131718 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:18.363 29036 29056 I SecurityCheck: Runtime pointer OK: label=JNI.CallVoidMethod addr=0x79c2131718 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:18.377 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JNI.GetObjectClass addr=0x79c212fb20 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:18.377 29036 29056 I SecurityCheck: Runtime pointer OK: label=JNI.GetObjectClass addr=0x79c212fb20 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:18.390 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JNI.DeleteLocalRef addr=0x79c212d208 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:18.390 29036 29056 I SecurityCheck: Runtime pointer OK: label=JNI.DeleteLocalRef addr=0x79c212d208 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:18.403 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JNI.GetStringUTFChars addr=0x79c2135a38 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:18.403 29036 29056 I SecurityCheck: Runtime pointer OK: label=JNI.GetStringUTFChars addr=0x79c2135a38 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:18.403 29036 29056 I SecurityCheck: JavaVM table address: vm=0x7a480f0380 table=0x79c239eeb0
+12-27 11:52:18.417 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JavaVM.GetEnv addr=0x79c214cf38 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:18.417 29036 29056 I SecurityCheck: Runtime pointer OK: label=JavaVM.GetEnv addr=0x79c214cf38 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:18.430 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JavaVM.AttachCurrentThread addr=0x79c214cd98 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:18.430 29036 29056 I SecurityCheck: Runtime pointer OK: label=JavaVM.AttachCurrentThread addr=0x79c214cd98 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:18.444 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JavaVM.DetachCurrentThread addr=0x79c214ce70 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:18.444 29036 29056 I SecurityCheck: Runtime pointer OK: label=JavaVM.DetachCurrentThread addr=0x79c214ce70 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:18.446 29036 29056 I SecurityCheck: Live code hash OK: hash=0xc5e8e637f0b17405 range=0x795b452000-0x795b474000 size=139264
+12-27 11:52:18.446 29036 29056 I SecurityCheck: runFastChecksInternal end: elapsed_ms=577 score=18 verdict=BLOCK
+12-27 11:52:18.446 29036 29056 I SecurityCheck: [manual_fast_cached_deep] SCORE=23 VERDICT=BLOCK
+12-27 11:52:18.446 29036 29056 I SecurityCheck: [manual_fast_cached_deep] ROOT_PATHS=CLEAN ROOT_MOUNTS=CLEAN DEADBEEF_PROBE=CLEAN KERNELSU_SUPERCALL=DETECTED SELINUX_INCONSISTENCY=CLEAN KERNELSU_PROBE=DETECTED MAPS_ARTIFACTS=CLEAN MAPS_FILTERED=CLEAN PROC_VIEW_MISMATCH=CLEAN SMAPS_CONSISTENCY=CLEAN SUSPICIOUS_MAPS=DETECTED
+12-27 11:52:18.446 29036 29056 I SecurityCheck: [manual_fast_cached_deep] DEBUGGER=CLEAN THREADS=CLEAN FDS=CLEAN LINKER_INLINE=CLEAN GOT_PLT=CLEAN
+12-27 11:52:18.446 29036 29056 I SecurityCheck: [manual_fast_cached_deep] USB_DEBUGGING=DETECTED BOOTLOADER_UNLOCKED=DETECTED BUILD_PROPS=DETECTED KERNEL_IDENTITY=CLEAN
+12-27 11:52:18.446 29036 29056 I SecurityCheck: [manual_fast_cached_deep] JNI_TABLE=CLEAN JVM_TABLE=CLEAN MODULES=CLEAN SELF_BREAKPOINTS=CLEAN
+12-27 11:52:18.446 29036 29056 I SecurityCheck: [manual_fast_cached_deep] ART_BRIDGE_CLASSES=CLEAN ART_STACK=CLEAN ART_CLASSLOADER=CLEAN ART_DEX_MAPS=CLEAN
+12-27 11:52:18.446 29036 29056 I SecurityCheck: [manual_fast_cached_deep] PACKAGE_RISK=CLEAN PACKAGE_INCONSISTENCY=CLEAN LOCATION_ENVIRONMENT=CLEAN FRAMEWORK_RUNTIME=CLEAN
+12-27 11:52:18.446 29036 29056 I SecurityCheck: [manual_fast_cached_deep] DISK_PUBLIC_ARTIFACTS=CLEAN DISK_ROOT_ARTIFACTS=DETECTED DISK_ZIP_MODULES=CLEAN DISK_APK_RISK=CLEAN
+12-27 11:52:18.446 29036 29056 I SecurityCheck: [manual_fast_cached_deep] SUSPICIOUS_PROCESS=CLEAN PROCESS_SCORE=0 SUSPICIOUS_PORTS=CLEAN PORT_SCORE=0
+12-27 11:52:18.446 29036 29056 I SecurityCheck: [manual_fast_cached_deep] ROOT_ASSISTED_ASYNC=UNAVAILABLE ROOT_ASSISTED_ROOT_VIEW=CLEAN ROOT_ASSISTED_MODULES=CLEAN ROOT_ASSISTED_PROCESS=CLEAN ROOT_ASSISTED_PORTS=CLEAN ROOT_VIEW_DELTA=CLEAN ROOT_ASSIST_SCORE=0
+12-27 11:52:18.446 29036 29056 I SecurityCheck: [manual_fast_cached_deep] EMULATOR=CLEAN MEMORY_LIVE=CLEAN MEMORY_DISK=CLEAN
+12-27 11:52:18.446 29036 29056 I SecurityCheck: [manual_fast_cached_deep] Deep fields are cached age_ms=5176
+12-27 11:52:18.809 28993 28993 I SecurityCheck: Unknown executable memfd mapping found
+12-27 11:52:18.809 28993 28993 I SecurityCheck: unknown executable memfd: range=0xa0128000-0xa2128000 size=33554432 perms=r-xs offset=0x2000000 path=/memfd:/jit-cache (deleted)
+12-27 11:52:18.809 28993 28993 I SecurityCheck: Debugger status clean: TracerPid=0
+12-27 11:52:18.821 28993 28993 I SecurityCheck: Symbol owner OK: name=fopen addr=0x7a44f60b60 owner=/system/lib64/libc.so symbol=fopen64 expected=libc.so
+12-27 11:52:18.821 28993 28993 I SecurityCheck: Symbol owner OK: name=read addr=0x7a44f53f90 owner=/system/lib64/libc.so symbol=read expected=libc.so
+12-27 11:52:18.821 28993 28993 I SecurityCheck: Symbol owner OK: name=open addr=0x7a44f0f1f0 owner=/system/lib64/libc.so symbol=open64 expected=libc.so
+12-27 11:52:18.821 28993 28993 I SecurityCheck: Symbol owner OK: name=openat addr=0x7a44f0f390 owner=/system/lib64/libc.so symbol=openat64 expected=libc.so
+12-27 11:52:18.821 28993 28993 I SecurityCheck: Symbol owner OK: name=access addr=0x7a44f05288 owner=/system/lib64/libc.so symbol=access expected=libc.so
+12-27 11:52:18.821 28993 28993 I SecurityCheck: Symbol owner OK: name=stat addr=0x7a44f12910 owner=/system/lib64/libc.so symbol=stat64 expected=libc.so
+12-27 11:52:18.821 28993 28993 I SecurityCheck: Symbol owner OK: name=fstat addr=0x7a44f537f0 owner=/system/lib64/libc.so symbol=fstat expected=libc.so
+12-27 11:52:18.821 28993 28993 I SecurityCheck: Symbol owner OK: name=readlink addr=0x7a44f108c8 owner=/system/lib64/libc.so symbol=readlink expected=libc.so
+12-27 11:52:18.822 28993 28993 I SecurityCheck: Symbol owner OK: name=mmap addr=0x7a44f53d30 owner=/system/lib64/libc.so symbol=mmap64 expected=libc.so
+12-27 11:52:18.822 28993 28993 I SecurityCheck: Symbol owner OK: name=mprotect addr=0x7a44f53d70 owner=/system/lib64/libc.so symbol=mprotect expected=libc.so
+12-27 11:52:18.822 28993 28993 I SecurityCheck: Symbol owner OK: name=pthread_create addr=0x7a44f684c0 owner=/system/lib64/libc.so symbol=pthread_create expected=libc.so
+12-27 11:52:18.822 28993 28993 I SecurityCheck: Symbol owner OK: name=dlopen addr=0x7a4746b014 owner=/system/lib64/libdl.so symbol=dlopen expected=libdl.so
+12-27 11:52:18.822 28993 28993 I SecurityCheck: Symbol owner OK: name=dlsym addr=0x7a4746b040 owner=/system/lib64/libdl.so symbol=dlsym expected=libdl.so
+12-27 11:52:18.822 28993 28993 I SecurityCheck: Symbol owner OK: name=android_dlopen_ext addr=0x7a4746b0ac owner=/system/lib64/libdl.so symbol=android_dlopen_ext expected=libdl.so
+12-27 11:52:18.822 28993 28993 I SecurityCheck: Resolved critical native symbols: count=14 fopen=0x7a44f60b60 read=0x7a44f53f90 open=0x7a44f0f1f0 openat=0x7a44f0f390 access=0x7a44f05288 stat=0x7a44f12910 fstat=0x7a44f537f0 readlink=0x7a44f108c8 mmap=0x7a44f53d30 mprotect=0x7a44f53d70 pthread_create=0x7a44f684c0 dlopen=0x7a4746b014 dlsym=0x7a4746b040 android_dlopen_ext=0x7a4746b0ac 
+12-27 11:52:18.822 28993 28993 I SecurityCheck: USB debugging signal: adbd service active: init.svc.adbd=running
+12-27 11:52:18.822 28993 28993 I SecurityCheck: USB debugging signal: USB config contains adb: sys.usb.config=mtp,adb
+12-27 11:52:18.822 28993 28993 I SecurityCheck: USB debugging signal: USB config contains adb: sys.usb.state=mtp,adb
+12-27 11:52:18.822 28993 28993 I SecurityCheck: USB debugging signal: USB config contains adb: persist.sys.usb.config=hisuite,mtp,mass_storage,adb,hdb
+12-27 11:52:18.822 28993 28993 I SecurityCheck: Bootloader prop snapshot begin
+12-27 11:52:18.822 28993 28993 I SecurityCheck: bootloader prop: ro.boot.flash.locked=0
+12-27 11:52:18.822 28993 28993 I SecurityCheck: bootloader prop: ro.boot.vbmeta.device_state=<unset>
+12-27 11:52:18.822 28993 28993 I SecurityCheck: bootloader prop: ro.boot.verifiedbootstate=orange
+12-27 11:52:18.822 28993 28993 I SecurityCheck: bootloader prop: ro.boot.veritymode=enforcing
+12-27 11:52:18.823 28993 28993 I SecurityCheck: bootloader prop: ro.boot.warranty_bit=<unset>
+12-27 11:52:18.823 28993 28993 I SecurityCheck: bootloader prop: ro.warranty_bit=<unset>
+12-27 11:52:18.823 28993 28993 I SecurityCheck: Bootloader signal: flash lock weak: ro.boot.flash.locked=0
+12-27 11:52:18.823 28993 28993 I SecurityCheck: Bootloader signal: verified boot not green: ro.boot.verifiedbootstate=orange
+12-27 11:52:18.823 28993 28993 I SecurityCheck: Build/security prop snapshot begin
+12-27 11:52:18.823 28993 28993 I SecurityCheck: build prop: ro.secure=1
+12-27 11:52:18.823 28993 28993 I SecurityCheck: build prop: ro.debuggable=1
+12-27 11:52:18.823 28993 28993 I SecurityCheck: build prop: ro.adb.secure=0
+12-27 11:52:18.823 28993 28993 I SecurityCheck: build prop: ro.build.tags=release-keys
+12-27 11:52:18.823 28993 28993 I SecurityCheck: build prop: ro.build.type=userdebug
+12-27 11:52:18.823 28993 28993 I SecurityCheck: build prop: ro.boot.selinux=permissive
+12-27 11:52:18.823 28993 28993 I SecurityCheck: Build prop signal: ro.debuggable=1
+12-27 11:52:18.823 28993 28993 I SecurityCheck: Build prop signal: ro.adb.secure=0
+12-27 11:52:18.823 28993 28993 I SecurityCheck: Build prop signal: build type debug: ro.build.type=userdebug
+12-27 11:52:18.823 28993 28993 I SecurityCheck: Build prop signal: SELinux permissive: ro.boot.selinux=permissive
+12-27 11:52:18.824 28993 28993 I SecurityCheck: uname snapshot: sysname=Linux release=3.18.66-g966d209 version=#1 SMP PREEMPT Wed Dec 5 21:36:33 CST 2018 machine=aarch64
+12-27 11:52:18.824 28993 28993 I SecurityCheck: kernel osrelease=3.18.66-g966d209
+12-27 11:52:18.824 28993 28993 I SecurityCheck: kernel version=#1 SMP PREEMPT Wed Dec 5 21:36:33 CST 2018
+12-27 11:52:18.824 28993 28993 I SecurityCheck: JNI table address: env=0x7a480dfe00 table=0x79c239eef0
+12-27 11:52:18.842 28993 28993 I SecurityCheck: Runtime pointer range OK: label=JNI.NewStringUTF addr=0x79c2134ad0 map=0x79c1f04000-0x79c238f000 perms=--xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:18.842 28993 28993 I SecurityCheck: Runtime pointer OK: label=JNI.NewStringUTF addr=0x79c2134ad0 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:18.861 28993 28993 I SecurityCheck: Runtime pointer range OK: label=JNI.GetMethodID addr=0x79c2130a88 map=0x79c1f04000-0x79c238f000 perms=--xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:18.861 28993 28993 I SecurityCheck: Runtime pointer OK: label=JNI.GetMethodID addr=0x79c2130a88 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:18.879 28993 28993 I SecurityCheck: Runtime pointer range OK: label=JNI.CallVoidMethod addr=0x79c2131718 map=0x79c1f04000-0x79c238f000 perms=--xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:18.879 28993 28993 I SecurityCheck: Runtime pointer OK: label=JNI.CallVoidMethod addr=0x79c2131718 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:18.897 28993 28993 I SecurityCheck: Runtime pointer range OK: label=JNI.GetObjectClass addr=0x79c212fb20 map=0x79c1f04000-0x79c238f000 perms=--xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:18.897 28993 28993 I SecurityCheck: Runtime pointer OK: label=JNI.GetObjectClass addr=0x79c212fb20 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:18.916 28993 28993 I SecurityCheck: Runtime pointer range OK: label=JNI.DeleteLocalRef addr=0x79c212d208 map=0x79c1f04000-0x79c238f000 perms=--xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:18.916 28993 28993 I SecurityCheck: Runtime pointer OK: label=JNI.DeleteLocalRef addr=0x79c212d208 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:18.934 28993 28993 I SecurityCheck: Runtime pointer range OK: label=JNI.GetStringUTFChars addr=0x79c2135a38 map=0x79c1f04000-0x79c238f000 perms=--xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:18.934 28993 28993 I SecurityCheck: Runtime pointer OK: label=JNI.GetStringUTFChars addr=0x79c2135a38 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:18.934 28993 28993 I SecurityCheck: JavaVM table address: vm=0x7a480f0380 table=0x79c239eeb0
+12-27 11:52:18.953 28993 28993 I SecurityCheck: Runtime pointer range OK: label=JavaVM.GetEnv addr=0x79c214cf38 map=0x79c1f04000-0x79c238f000 perms=--xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:18.953 28993 28993 I SecurityCheck: Runtime pointer OK: label=JavaVM.GetEnv addr=0x79c214cf38 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:18.971 28993 28993 I SecurityCheck: Runtime pointer range OK: label=JavaVM.AttachCurrentThread addr=0x79c214cd98 map=0x79c1f04000-0x79c238f000 perms=--xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:18.971 28993 28993 I SecurityCheck: Runtime pointer OK: label=JavaVM.AttachCurrentThread addr=0x79c214cd98 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:18.989 28993 28993 I SecurityCheck: Runtime pointer range OK: label=JavaVM.DetachCurrentThread addr=0x79c214ce70 map=0x79c1f04000-0x79c238f000 perms=--xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:18.990 28993 28993 I SecurityCheck: Runtime pointer OK: label=JavaVM.DetachCurrentThread addr=0x79c214ce70 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:18.993 28993 28993 I SecurityCheck: Live code hash OK: hash=0xc5e8e637f0b17405 range=0x795a39a000-0x795a3bc000 size=139264
+12-27 11:52:18.993 28993 28993 I SecurityCheck: runFastChecksInternal end: elapsed_ms=777 score=18 verdict=BLOCK
+12-27 11:52:18.993 28993 28993 I SecurityCheck: [manual_fast_cached_deep] SCORE=23 VERDICT=BLOCK
+12-27 11:52:18.993 28993 28993 I SecurityCheck: [manual_fast_cached_deep] ROOT_PATHS=CLEAN ROOT_MOUNTS=CLEAN DEADBEEF_PROBE=CLEAN KERNELSU_SUPERCALL=DETECTED SELINUX_INCONSISTENCY=CLEAN KERNELSU_PROBE=DETECTED MAPS_ARTIFACTS=CLEAN MAPS_FILTERED=CLEAN PROC_VIEW_MISMATCH=CLEAN SMAPS_CONSISTENCY=CLEAN SUSPICIOUS_MAPS=DETECTED
+12-27 11:52:18.993 28993 28993 I SecurityCheck: [manual_fast_cached_deep] DEBUGGER=CLEAN THREADS=CLEAN FDS=CLEAN LINKER_INLINE=CLEAN GOT_PLT=CLEAN
+12-27 11:52:18.993 28993 28993 I SecurityCheck: [manual_fast_cached_deep] USB_DEBUGGING=DETECTED BOOTLOADER_UNLOCKED=DETECTED BUILD_PROPS=DETECTED KERNEL_IDENTITY=CLEAN
+12-27 11:52:18.993 28993 28993 I SecurityCheck: [manual_fast_cached_deep] JNI_TABLE=CLEAN JVM_TABLE=CLEAN MODULES=CLEAN SELF_BREAKPOINTS=CLEAN
+12-27 11:52:18.993 28993 28993 I SecurityCheck: [manual_fast_cached_deep] ART_BRIDGE_CLASSES=CLEAN ART_STACK=CLEAN ART_CLASSLOADER=CLEAN ART_DEX_MAPS=CLEAN
+12-27 11:52:18.993 28993 28993 I SecurityCheck: [manual_fast_cached_deep] PACKAGE_RISK=CLEAN PACKAGE_INCONSISTENCY=CLEAN LOCATION_ENVIRONMENT=CLEAN FRAMEWORK_RUNTIME=CLEAN
+12-27 11:52:18.993 28993 28993 I SecurityCheck: [manual_fast_cached_deep] DISK_PUBLIC_ARTIFACTS=CLEAN DISK_ROOT_ARTIFACTS=DETECTED DISK_ZIP_MODULES=CLEAN DISK_APK_RISK=CLEAN
+12-27 11:52:18.993 28993 28993 I SecurityCheck: [manual_fast_cached_deep] SUSPICIOUS_PROCESS=CLEAN PROCESS_SCORE=0 SUSPICIOUS_PORTS=CLEAN PORT_SCORE=0
+12-27 11:52:18.993 28993 28993 I SecurityCheck: [manual_fast_cached_deep] ROOT_ASSISTED_ASYNC=UNAVAILABLE ROOT_ASSISTED_ROOT_VIEW=CLEAN ROOT_ASSISTED_MODULES=CLEAN ROOT_ASSISTED_PROCESS=CLEAN ROOT_ASSISTED_PORTS=CLEAN ROOT_VIEW_DELTA=CLEAN ROOT_ASSIST_SCORE=0
+12-27 11:52:18.993 28993 28993 I SecurityCheck: [manual_fast_cached_deep] EMULATOR=CLEAN MEMORY_LIVE=CLEAN MEMORY_DISK=CLEAN
+12-27 11:52:18.993 28993 28993 I SecurityCheck: [manual_fast_cached_deep] Deep fields are cached age_ms=6571
+12-27 11:52:19.849 29036 29056 I SecurityCheck: runFastChecksInternal begin: env=0x79b08c9580
+12-27 11:52:19.872 29036 29056 I SecurityCheck: SELinux text views agree: label=attr/current value=u:r:isolated_app:s0:c512,c768
+12-27 11:52:19.872 29036 29056 I SecurityCheck: SELinux text views agree: label=attr/prev value=u:r:init:s0
+12-27 11:52:19.873 29036 29056 I SecurityCheck: SELinux text views agree: label=thread-attr/current value=u:r:isolated_app:s0:c512,c768
+12-27 11:52:19.873 29036 29056 I SecurityCheck: SELinux text views agree: label=selinuxfs/enforce value=0
+12-27 11:52:19.874 29036 29056 I SecurityCheck: SELinux status snapshot: version=1 sequence=0 enforcing=0 policyload=0 deny_unknown=1
+12-27 11:52:19.874 29036 29056 I SecurityCheck: SELinux view consistency summary: suspicious=0
+12-27 11:52:20.315 29036 29056 I SecurityCheck: Unknown executable memfd mapping found
+12-27 11:52:20.316 29036 29056 I SecurityCheck: unknown executable memfd: range=0xa0128000-0xa2128000 size=33554432 perms=r-xs offset=0x2000000 path=/memfd:/jit-cache (deleted)
+12-27 11:52:20.316 29036 29056 I SecurityCheck: Debugger status clean: TracerPid=0
+12-27 11:52:20.324 29036 29056 I SecurityCheck: Symbol owner OK: name=fopen addr=0x7a44f60b60 owner=/system/lib64/libc.so symbol=fopen64 expected=libc.so
+12-27 11:52:20.325 29036 29056 I SecurityCheck: Symbol owner OK: name=read addr=0x7a44f53f90 owner=/system/lib64/libc.so symbol=read expected=libc.so
+12-27 11:52:20.325 29036 29056 I SecurityCheck: Symbol owner OK: name=open addr=0x7a44f0f1f0 owner=/system/lib64/libc.so symbol=open64 expected=libc.so
+12-27 11:52:20.325 29036 29056 I SecurityCheck: Symbol owner OK: name=openat addr=0x7a44f0f390 owner=/system/lib64/libc.so symbol=openat64 expected=libc.so
+12-27 11:52:20.325 29036 29056 I SecurityCheck: Symbol owner OK: name=access addr=0x7a44f05288 owner=/system/lib64/libc.so symbol=access expected=libc.so
+12-27 11:52:20.325 29036 29056 I SecurityCheck: Symbol owner OK: name=stat addr=0x7a44f12910 owner=/system/lib64/libc.so symbol=stat64 expected=libc.so
+12-27 11:52:20.325 29036 29056 I SecurityCheck: Symbol owner OK: name=fstat addr=0x7a44f537f0 owner=/system/lib64/libc.so symbol=fstat expected=libc.so
+12-27 11:52:20.325 29036 29056 I SecurityCheck: Symbol owner OK: name=readlink addr=0x7a44f108c8 owner=/system/lib64/libc.so symbol=readlink expected=libc.so
+12-27 11:52:20.325 29036 29056 I SecurityCheck: Symbol owner OK: name=mmap addr=0x7a44f53d30 owner=/system/lib64/libc.so symbol=mmap64 expected=libc.so
+12-27 11:52:20.325 29036 29056 I SecurityCheck: Symbol owner OK: name=mprotect addr=0x7a44f53d70 owner=/system/lib64/libc.so symbol=mprotect expected=libc.so
+12-27 11:52:20.325 29036 29056 I SecurityCheck: Symbol owner OK: name=pthread_create addr=0x7a44f684c0 owner=/system/lib64/libc.so symbol=pthread_create expected=libc.so
+12-27 11:52:20.325 29036 29056 I SecurityCheck: Symbol owner OK: name=dlopen addr=0x7a4746b014 owner=/system/lib64/libdl.so symbol=dlopen expected=libdl.so
+12-27 11:52:20.325 29036 29056 I SecurityCheck: Symbol owner OK: name=dlsym addr=0x7a4746b040 owner=/system/lib64/libdl.so symbol=dlsym expected=libdl.so
+12-27 11:52:20.325 29036 29056 I SecurityCheck: Symbol owner OK: name=android_dlopen_ext addr=0x7a4746b0ac owner=/system/lib64/libdl.so symbol=android_dlopen_ext expected=libdl.so
+12-27 11:52:20.325 29036 29056 I SecurityCheck: Resolved critical native symbols: count=14 fopen=0x7a44f60b60 read=0x7a44f53f90 open=0x7a44f0f1f0 openat=0x7a44f0f390 access=0x7a44f05288 stat=0x7a44f12910 fstat=0x7a44f537f0 readlink=0x7a44f108c8 mmap=0x7a44f53d30 mprotect=0x7a44f53d70 pthread_create=0x7a44f684c0 dlopen=0x7a4746b014 dlsym=0x7a4746b040 android_dlopen_ext=0x7a4746b0ac 
+12-27 11:52:20.325 29036 29056 I SecurityCheck: USB debugging signal: adbd service active: init.svc.adbd=running
+12-27 11:52:20.326 29036 29056 I SecurityCheck: USB debugging signal: USB config contains adb: sys.usb.config=mtp,adb
+12-27 11:52:20.326 29036 29056 I SecurityCheck: USB debugging signal: USB config contains adb: sys.usb.state=mtp,adb
+12-27 11:52:20.326 29036 29056 I SecurityCheck: USB debugging signal: USB config contains adb: persist.sys.usb.config=hisuite,mtp,mass_storage,adb,hdb
+12-27 11:52:20.326 29036 29056 I SecurityCheck: Bootloader prop snapshot begin
+12-27 11:52:20.326 29036 29056 I SecurityCheck: bootloader prop: ro.boot.flash.locked=0
+12-27 11:52:20.326 29036 29056 I SecurityCheck: bootloader prop: ro.boot.vbmeta.device_state=<unset>
+12-27 11:52:20.326 29036 29056 I SecurityCheck: bootloader prop: ro.boot.verifiedbootstate=orange
+12-27 11:52:20.326 29036 29056 I SecurityCheck: bootloader prop: ro.boot.veritymode=enforcing
+12-27 11:52:20.326 29036 29056 I SecurityCheck: bootloader prop: ro.boot.warranty_bit=<unset>
+12-27 11:52:20.326 29036 29056 I SecurityCheck: bootloader prop: ro.warranty_bit=<unset>
+12-27 11:52:20.326 29036 29056 I SecurityCheck: Bootloader signal: flash lock weak: ro.boot.flash.locked=0
+12-27 11:52:20.326 29036 29056 I SecurityCheck: Bootloader signal: verified boot not green: ro.boot.verifiedbootstate=orange
+12-27 11:52:20.326 29036 29056 I SecurityCheck: Build/security prop snapshot begin
+12-27 11:52:20.326 29036 29056 I SecurityCheck: build prop: ro.secure=1
+12-27 11:52:20.326 29036 29056 I SecurityCheck: build prop: ro.debuggable=1
+12-27 11:52:20.326 29036 29056 I SecurityCheck: build prop: ro.adb.secure=0
+12-27 11:52:20.326 29036 29056 I SecurityCheck: build prop: ro.build.tags=release-keys
+12-27 11:52:20.326 29036 29056 I SecurityCheck: build prop: ro.build.type=userdebug
+12-27 11:52:20.326 29036 29056 I SecurityCheck: build prop: ro.boot.selinux=permissive
+12-27 11:52:20.326 29036 29056 I SecurityCheck: Build prop signal: ro.debuggable=1
+12-27 11:52:20.326 29036 29056 I SecurityCheck: Build prop signal: ro.adb.secure=0
+12-27 11:52:20.327 29036 29056 I SecurityCheck: Build prop signal: build type debug: ro.build.type=userdebug
+12-27 11:52:20.327 29036 29056 I SecurityCheck: Build prop signal: SELinux permissive: ro.boot.selinux=permissive
+12-27 11:52:20.327 29036 29056 I SecurityCheck: uname snapshot: sysname=Linux release=3.18.66-g966d209 version=#1 SMP PREEMPT Wed Dec 5 21:36:33 CST 2018 machine=aarch64
+12-27 11:52:20.327 29036 29056 I SecurityCheck: kernel osrelease=3.18.66-g966d209
+12-27 11:52:20.327 29036 29056 I SecurityCheck: kernel version=#1 SMP PREEMPT Wed Dec 5 21:36:33 CST 2018
+12-27 11:52:20.327 29036 29056 I SecurityCheck: JNI table address: env=0x79b08c9580 table=0x79c239eef0
+12-27 11:52:20.341 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JNI.NewStringUTF addr=0x79c2134ad0 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:20.341 29036 29056 I SecurityCheck: Runtime pointer OK: label=JNI.NewStringUTF addr=0x79c2134ad0 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:20.355 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JNI.GetMethodID addr=0x79c2130a88 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:20.355 29036 29056 I SecurityCheck: Runtime pointer OK: label=JNI.GetMethodID addr=0x79c2130a88 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:20.369 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JNI.CallVoidMethod addr=0x79c2131718 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:20.369 29036 29056 I SecurityCheck: Runtime pointer OK: label=JNI.CallVoidMethod addr=0x79c2131718 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:20.384 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JNI.GetObjectClass addr=0x79c212fb20 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:20.384 29036 29056 I SecurityCheck: Runtime pointer OK: label=JNI.GetObjectClass addr=0x79c212fb20 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:20.399 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JNI.DeleteLocalRef addr=0x79c212d208 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:20.399 29036 29056 I SecurityCheck: Runtime pointer OK: label=JNI.DeleteLocalRef addr=0x79c212d208 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:20.415 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JNI.GetStringUTFChars addr=0x79c2135a38 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:20.415 29036 29056 I SecurityCheck: Runtime pointer OK: label=JNI.GetStringUTFChars addr=0x79c2135a38 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:20.415 29036 29056 I SecurityCheck: JavaVM table address: vm=0x7a480f0380 table=0x79c239eeb0
+12-27 11:52:20.429 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JavaVM.GetEnv addr=0x79c214cf38 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:20.430 29036 29056 I SecurityCheck: Runtime pointer OK: label=JavaVM.GetEnv addr=0x79c214cf38 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:20.444 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JavaVM.AttachCurrentThread addr=0x79c214cd98 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:20.444 29036 29056 I SecurityCheck: Runtime pointer OK: label=JavaVM.AttachCurrentThread addr=0x79c214cd98 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:20.459 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JavaVM.DetachCurrentThread addr=0x79c214ce70 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:20.459 29036 29056 I SecurityCheck: Runtime pointer OK: label=JavaVM.DetachCurrentThread addr=0x79c214ce70 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:20.462 29036 29056 I SecurityCheck: Live code hash OK: hash=0xc5e8e637f0b17405 range=0x795b452000-0x795b474000 size=139264
+12-27 11:52:20.462 29036 29056 I SecurityCheck: runFastChecksInternal end: elapsed_ms=613 score=18 verdict=BLOCK
+12-27 11:52:20.462 29036 29056 I SecurityCheck: [manual_fast_cached_deep] SCORE=23 VERDICT=BLOCK
+12-27 11:52:20.462 29036 29056 I SecurityCheck: [manual_fast_cached_deep] ROOT_PATHS=CLEAN ROOT_MOUNTS=CLEAN DEADBEEF_PROBE=CLEAN KERNELSU_SUPERCALL=DETECTED SELINUX_INCONSISTENCY=CLEAN KERNELSU_PROBE=DETECTED MAPS_ARTIFACTS=CLEAN MAPS_FILTERED=CLEAN PROC_VIEW_MISMATCH=CLEAN SMAPS_CONSISTENCY=CLEAN SUSPICIOUS_MAPS=DETECTED
+12-27 11:52:20.462 29036 29056 I SecurityCheck: [manual_fast_cached_deep] DEBUGGER=CLEAN THREADS=CLEAN FDS=CLEAN LINKER_INLINE=CLEAN GOT_PLT=CLEAN
+12-27 11:52:20.462 29036 29056 I SecurityCheck: [manual_fast_cached_deep] USB_DEBUGGING=DETECTED BOOTLOADER_UNLOCKED=DETECTED BUILD_PROPS=DETECTED KERNEL_IDENTITY=CLEAN
+12-27 11:52:20.462 29036 29056 I SecurityCheck: [manual_fast_cached_deep] JNI_TABLE=CLEAN JVM_TABLE=CLEAN MODULES=CLEAN SELF_BREAKPOINTS=CLEAN
+12-27 11:52:20.462 29036 29056 I SecurityCheck: [manual_fast_cached_deep] ART_BRIDGE_CLASSES=CLEAN ART_STACK=CLEAN ART_CLASSLOADER=CLEAN ART_DEX_MAPS=CLEAN
+12-27 11:52:20.462 29036 29056 I SecurityCheck: [manual_fast_cached_deep] PACKAGE_RISK=CLEAN PACKAGE_INCONSISTENCY=CLEAN LOCATION_ENVIRONMENT=CLEAN FRAMEWORK_RUNTIME=CLEAN
+12-27 11:52:20.462 29036 29056 I SecurityCheck: [manual_fast_cached_deep] DISK_PUBLIC_ARTIFACTS=CLEAN DISK_ROOT_ARTIFACTS=DETECTED DISK_ZIP_MODULES=CLEAN DISK_APK_RISK=CLEAN
+12-27 11:52:20.462 29036 29056 I SecurityCheck: [manual_fast_cached_deep] SUSPICIOUS_PROCESS=CLEAN PROCESS_SCORE=0 SUSPICIOUS_PORTS=CLEAN PORT_SCORE=0
+12-27 11:52:20.462 29036 29056 I SecurityCheck: [manual_fast_cached_deep] ROOT_ASSISTED_ASYNC=UNAVAILABLE ROOT_ASSISTED_ROOT_VIEW=CLEAN ROOT_ASSISTED_MODULES=CLEAN ROOT_ASSISTED_PROCESS=CLEAN ROOT_ASSISTED_PORTS=CLEAN ROOT_VIEW_DELTA=CLEAN ROOT_ASSIST_SCORE=0
+12-27 11:52:20.462 29036 29056 I SecurityCheck: [manual_fast_cached_deep] EMULATOR=CLEAN MEMORY_LIVE=CLEAN MEMORY_DISK=CLEAN
+12-27 11:52:20.462 29036 29056 I SecurityCheck: [manual_fast_cached_deep] Deep fields are cached age_ms=7192
+12-27 11:52:20.470 29036 29056 I SecurityCheck: runFastChecksInternal begin: env=0x79b08c9580
+12-27 11:52:20.487 29036 29056 I SecurityCheck: SELinux text views agree: label=attr/current value=u:r:isolated_app:s0:c512,c768
+12-27 11:52:20.488 29036 29056 I SecurityCheck: SELinux text views agree: label=attr/prev value=u:r:init:s0
+12-27 11:52:20.488 29036 29056 I SecurityCheck: SELinux text views agree: label=thread-attr/current value=u:r:isolated_app:s0:c512,c768
+12-27 11:52:20.488 29036 29056 I SecurityCheck: SELinux text views agree: label=selinuxfs/enforce value=0
+12-27 11:52:20.489 29036 29056 I SecurityCheck: SELinux status snapshot: version=1 sequence=0 enforcing=0 policyload=0 deny_unknown=1
+12-27 11:52:20.489 29036 29056 I SecurityCheck: SELinux view consistency summary: suspicious=0
+12-27 11:52:20.925 29036 29056 I SecurityCheck: Unknown executable memfd mapping found
+12-27 11:52:20.925 29036 29056 I SecurityCheck: unknown executable memfd: range=0xa0128000-0xa2128000 size=33554432 perms=r-xs offset=0x2000000 path=/memfd:/jit-cache (deleted)
+12-27 11:52:20.925 29036 29056 I SecurityCheck: Debugger status clean: TracerPid=0
+12-27 11:52:20.938 29036 29056 I SecurityCheck: Symbol owner OK: name=fopen addr=0x7a44f60b60 owner=/system/lib64/libc.so symbol=fopen64 expected=libc.so
+12-27 11:52:20.938 29036 29056 I SecurityCheck: Symbol owner OK: name=read addr=0x7a44f53f90 owner=/system/lib64/libc.so symbol=read expected=libc.so
+12-27 11:52:20.938 29036 29056 I SecurityCheck: Symbol owner OK: name=open addr=0x7a44f0f1f0 owner=/system/lib64/libc.so symbol=open64 expected=libc.so
+12-27 11:52:20.938 29036 29056 I SecurityCheck: Symbol owner OK: name=openat addr=0x7a44f0f390 owner=/system/lib64/libc.so symbol=openat64 expected=libc.so
+12-27 11:52:20.938 29036 29056 I SecurityCheck: Symbol owner OK: name=access addr=0x7a44f05288 owner=/system/lib64/libc.so symbol=access expected=libc.so
+12-27 11:52:20.938 29036 29056 I SecurityCheck: Symbol owner OK: name=stat addr=0x7a44f12910 owner=/system/lib64/libc.so symbol=stat64 expected=libc.so
+12-27 11:52:20.939 29036 29056 I SecurityCheck: Symbol owner OK: name=fstat addr=0x7a44f537f0 owner=/system/lib64/libc.so symbol=fstat expected=libc.so
+12-27 11:52:20.939 29036 29056 I SecurityCheck: Symbol owner OK: name=readlink addr=0x7a44f108c8 owner=/system/lib64/libc.so symbol=readlink expected=libc.so
+12-27 11:52:20.939 29036 29056 I SecurityCheck: Symbol owner OK: name=mmap addr=0x7a44f53d30 owner=/system/lib64/libc.so symbol=mmap64 expected=libc.so
+12-27 11:52:20.939 29036 29056 I SecurityCheck: Symbol owner OK: name=mprotect addr=0x7a44f53d70 owner=/system/lib64/libc.so symbol=mprotect expected=libc.so
+12-27 11:52:20.939 29036 29056 I SecurityCheck: Symbol owner OK: name=pthread_create addr=0x7a44f684c0 owner=/system/lib64/libc.so symbol=pthread_create expected=libc.so
+12-27 11:52:20.939 29036 29056 I SecurityCheck: Symbol owner OK: name=dlopen addr=0x7a4746b014 owner=/system/lib64/libdl.so symbol=dlopen expected=libdl.so
+12-27 11:52:20.939 29036 29056 I SecurityCheck: Symbol owner OK: name=dlsym addr=0x7a4746b040 owner=/system/lib64/libdl.so symbol=dlsym expected=libdl.so
+12-27 11:52:20.939 29036 29056 I SecurityCheck: Symbol owner OK: name=android_dlopen_ext addr=0x7a4746b0ac owner=/system/lib64/libdl.so symbol=android_dlopen_ext expected=libdl.so
+12-27 11:52:20.939 29036 29056 I SecurityCheck: Resolved critical native symbols: count=14 fopen=0x7a44f60b60 read=0x7a44f53f90 open=0x7a44f0f1f0 openat=0x7a44f0f390 access=0x7a44f05288 stat=0x7a44f12910 fstat=0x7a44f537f0 readlink=0x7a44f108c8 mmap=0x7a44f53d30 mprotect=0x7a44f53d70 pthread_create=0x7a44f684c0 dlopen=0x7a4746b014 dlsym=0x7a4746b040 android_dlopen_ext=0x7a4746b0ac 
+12-27 11:52:20.939 29036 29056 I SecurityCheck: USB debugging signal: adbd service active: init.svc.adbd=running
+12-27 11:52:20.939 29036 29056 I SecurityCheck: USB debugging signal: USB config contains adb: sys.usb.config=mtp,adb
+12-27 11:52:20.939 29036 29056 I SecurityCheck: USB debugging signal: USB config contains adb: sys.usb.state=mtp,adb
+12-27 11:52:20.939 29036 29056 I SecurityCheck: USB debugging signal: USB config contains adb: persist.sys.usb.config=hisuite,mtp,mass_storage,adb,hdb
+12-27 11:52:20.939 29036 29056 I SecurityCheck: Bootloader prop snapshot begin
+12-27 11:52:20.939 29036 29056 I SecurityCheck: bootloader prop: ro.boot.flash.locked=0
+12-27 11:52:20.939 29036 29056 I SecurityCheck: bootloader prop: ro.boot.vbmeta.device_state=<unset>
+12-27 11:52:20.939 29036 29056 I SecurityCheck: bootloader prop: ro.boot.verifiedbootstate=orange
+12-27 11:52:20.939 29036 29056 I SecurityCheck: bootloader prop: ro.boot.veritymode=enforcing
+12-27 11:52:20.939 29036 29056 I SecurityCheck: bootloader prop: ro.boot.warranty_bit=<unset>
+12-27 11:52:20.940 29036 29056 I SecurityCheck: bootloader prop: ro.warranty_bit=<unset>
+12-27 11:52:20.940 29036 29056 I SecurityCheck: Bootloader signal: flash lock weak: ro.boot.flash.locked=0
+12-27 11:52:20.940 29036 29056 I SecurityCheck: Bootloader signal: verified boot not green: ro.boot.verifiedbootstate=orange
+12-27 11:52:20.940 29036 29056 I SecurityCheck: Build/security prop snapshot begin
+12-27 11:52:20.940 29036 29056 I SecurityCheck: build prop: ro.secure=1
+12-27 11:52:20.940 29036 29056 I SecurityCheck: build prop: ro.debuggable=1
+12-27 11:52:20.940 29036 29056 I SecurityCheck: build prop: ro.adb.secure=0
+12-27 11:52:20.940 29036 29056 I SecurityCheck: build prop: ro.build.tags=release-keys
+12-27 11:52:20.940 29036 29056 I SecurityCheck: build prop: ro.build.type=userdebug
+12-27 11:52:20.940 29036 29056 I SecurityCheck: build prop: ro.boot.selinux=permissive
+12-27 11:52:20.940 29036 29056 I SecurityCheck: Build prop signal: ro.debuggable=1
+12-27 11:52:20.940 29036 29056 I SecurityCheck: Build prop signal: ro.adb.secure=0
+12-27 11:52:20.940 29036 29056 I SecurityCheck: Build prop signal: build type debug: ro.build.type=userdebug
+12-27 11:52:20.940 29036 29056 I SecurityCheck: Build prop signal: SELinux permissive: ro.boot.selinux=permissive
+12-27 11:52:20.941 29036 29056 I SecurityCheck: uname snapshot: sysname=Linux release=3.18.66-g966d209 version=#1 SMP PREEMPT Wed Dec 5 21:36:33 CST 2018 machine=aarch64
+12-27 11:52:20.941 29036 29056 I SecurityCheck: kernel osrelease=3.18.66-g966d209
+12-27 11:52:20.941 29036 29056 I SecurityCheck: kernel version=#1 SMP PREEMPT Wed Dec 5 21:36:33 CST 2018
+12-27 11:52:20.941 29036 29056 I SecurityCheck: JNI table address: env=0x79b08c9580 table=0x79c239eef0
+12-27 11:52:20.956 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JNI.NewStringUTF addr=0x79c2134ad0 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:20.956 29036 29056 I SecurityCheck: Runtime pointer OK: label=JNI.NewStringUTF addr=0x79c2134ad0 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:20.972 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JNI.GetMethodID addr=0x79c2130a88 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:20.972 29036 29056 I SecurityCheck: Runtime pointer OK: label=JNI.GetMethodID addr=0x79c2130a88 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:20.986 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JNI.CallVoidMethod addr=0x79c2131718 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:20.986 29036 29056 I SecurityCheck: Runtime pointer OK: label=JNI.CallVoidMethod addr=0x79c2131718 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:21.001 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JNI.GetObjectClass addr=0x79c212fb20 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:21.001 29036 29056 I SecurityCheck: Runtime pointer OK: label=JNI.GetObjectClass addr=0x79c212fb20 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:21.017 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JNI.DeleteLocalRef addr=0x79c212d208 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:21.017 29036 29056 I SecurityCheck: Runtime pointer OK: label=JNI.DeleteLocalRef addr=0x79c212d208 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:21.032 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JNI.GetStringUTFChars addr=0x79c2135a38 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:21.032 29036 29056 I SecurityCheck: Runtime pointer OK: label=JNI.GetStringUTFChars addr=0x79c2135a38 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:21.032 29036 29056 I SecurityCheck: JavaVM table address: vm=0x7a480f0380 table=0x79c239eeb0
+12-27 11:52:21.047 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JavaVM.GetEnv addr=0x79c214cf38 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:21.047 29036 29056 I SecurityCheck: Runtime pointer OK: label=JavaVM.GetEnv addr=0x79c214cf38 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:21.062 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JavaVM.AttachCurrentThread addr=0x79c214cd98 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:21.062 29036 29056 I SecurityCheck: Runtime pointer OK: label=JavaVM.AttachCurrentThread addr=0x79c214cd98 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:21.078 29036 29056 I SecurityCheck: Runtime pointer range OK: label=JavaVM.DetachCurrentThread addr=0x79c214ce70 map=0x79c1f04000-0x79c238f000 perms=r-xp path=/apex/com.android.runtime/lib64/libart.so
+12-27 11:52:21.078 29036 29056 I SecurityCheck: Runtime pointer OK: label=JavaVM.DetachCurrentThread addr=0x79c214ce70 owner=/apex/com.android.runtime/lib64/libart.so symbol=<none>
+12-27 11:52:21.080 29036 29056 I SecurityCheck: Live code hash OK: hash=0xc5e8e637f0b17405 range=0x795b452000-0x795b474000 size=139264
+12-27 11:52:21.081 29036 29056 I SecurityCheck: runFastChecksInternal end: elapsed_ms=611 score=18 verdict=BLOCK
+12-27 11:52:21.081 29036 29056 I SecurityCheck: [manual_fast_cached_deep] SCORE=23 VERDICT=BLOCK
+12-27 11:52:21.081 29036 29056 I SecurityCheck: [manual_fast_cached_deep] ROOT_PATHS=CLEAN ROOT_MOUNTS=CLEAN DEADBEEF_PROBE=CLEAN KERNELSU_SUPERCALL=DETECTED SELINUX_INCONSISTENCY=CLEAN KERNELSU_PROBE=DETECTED MAPS_ARTIFACTS=CLEAN MAPS_FILTERED=CLEAN PROC_VIEW_MISMATCH=CLEAN SMAPS_CONSISTENCY=CLEAN SUSPICIOUS_MAPS=DETECTED
+12-27 11:52:21.081 29036 29056 I SecurityCheck: [manual_fast_cached_deep] DEBUGGER=CLEAN THREADS=CLEAN FDS=CLEAN LINKER_INLINE=CLEAN GOT_PLT=CLEAN
+12-27 11:52:21.081 29036 29056 I SecurityCheck: [manual_fast_cached_deep] USB_DEBUGGING=DETECTED BOOTLOADER_UNLOCKED=DETECTED BUILD_PROPS=DETECTED KERNEL_IDENTITY=CLEAN
+12-27 11:52:21.081 29036 29056 I SecurityCheck: [manual_fast_cached_deep] JNI_TABLE=CLEAN JVM_TABLE=CLEAN MODULES=CLEAN SELF_BREAKPOINTS=CLEAN
+12-27 11:52:21.081 29036 29056 I SecurityCheck: [manual_fast_cached_deep] ART_BRIDGE_CLASSES=CLEAN ART_STACK=CLEAN ART_CLASSLOADER=CLEAN ART_DEX_MAPS=CLEAN
+12-27 11:52:21.081 29036 29056 I SecurityCheck: [manual_fast_cached_deep] PACKAGE_RISK=CLEAN PACKAGE_INCONSISTENCY=CLEAN LOCATION_ENVIRONMENT=CLEAN FRAMEWORK_RUNTIME=CLEAN
+12-27 11:52:21.081 29036 29056 I SecurityCheck: [manual_fast_cached_deep] DISK_PUBLIC_ARTIFACTS=CLEAN DISK_ROOT_ARTIFACTS=DETECTED DISK_ZIP_MODULES=CLEAN DISK_APK_RISK=CLEAN
+12-27 11:52:21.081 29036 29056 I SecurityCheck: [manual_fast_cached_deep] SUSPICIOUS_PROCESS=CLEAN PROCESS_SCORE=0 SUSPICIOUS_PORTS=CLEAN PORT_SCORE=0
+12-27 11:52:21.081 29036 29056 I SecurityCheck: [manual_fast_cached_deep] ROOT_ASSISTED_ASYNC=UNAVAILABLE ROOT_ASSISTED_ROOT_VIEW=CLEAN ROOT_ASSISTED_MODULES=CLEAN ROOT_ASSISTED_PROCESS=CLEAN ROOT_ASSISTED_PORTS=CLEAN ROOT_VIEW_DELTA=CLEAN ROOT_ASSIST_SCORE=0
+12-27 11:52:21.081 29036 29056 I SecurityCheck: [manual_fast_cached_deep] EMULATOR=CLEAN MEMORY_LIVE=CLEAN MEMORY_DISK=CLEAN
+12-27 11:52:21.081 29036 29056 I SecurityCheck: [manual_fast_cached_deep] Deep fields are cached age_ms=7811
+12-27 11:52:22.794 29415 29435 I SecurityCheck: RegisterNatives target class=com/example/securitysample/SecurityChecker methods=4 setCallback=0x795b457b0c runAllChecks=0x795b457b9c getNativeLog=0x795b459e8c clearNativeLog=0x795b459eec
+12-27 11:52:22.794 29415 29435 I SecurityCheck: RegisterNatives completed for SecurityChecker
+12-27 11:52:22.823 29415 29435 I SecurityCheck: self code mapping resolved: range=0x795b44c000-0x795b46e000 size=139264 perms=r-xp offset=0xff000 path=/data/app/com.example.securitysample-LFPNz_beYCxjHUBoXofDyQ==/base.apk
+12-27 11:52:22.823 29415 29435 I SecurityCheck: self_so_path=/data/app/com.example.securitysample-LFPNz_beYCxjHUBoXofDyQ==/base.apk code_file_offset=0xff000 probe=0x795b457464
