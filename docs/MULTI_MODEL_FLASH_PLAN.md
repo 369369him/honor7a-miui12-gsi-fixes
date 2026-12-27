@@ -1,5 +1,7 @@
 # 多机型 / 多容量一键刷机包设计
 
+## 中文版
+
 ## 目标
 
 将本地一键刷机工具从单一 `AUM-AL00 32GB` 扩展到：
@@ -167,3 +169,178 @@ vendor/cust 必须与机型匹配，不能直接套 AL00 vendor。
 5. 脚本自动检测机型与存储容量，选择 profile，扩容并刷入。
 
 但底层必须 refusal-first：**检测不匹配就停，不猜、不强行刷。**
+
+---
+
+## English Version
+
+# Multi-Model / Multi-Capacity One-Click Flash Package Design
+
+## Goal
+
+Extend the local one-click flashing tool from the single `AUM-AL00 32GB` profile to:
+
+```text
+3GB + 32GB devices
+2GB + 16GB devices
+different AUM submodels / CUST / model names
+```
+
+The goal is **not** to make one universal image that flashes every model.  
+The goal is:
+
+> **one tool framework + per-model/per-storage profiles + strict detection + matching images.**
+
+## Why one ZIP cannot safely flash every model
+
+The extracted stock firmware archive contains multiple model-specific subpackages, for example:
+
+```text
+AUM-AL00A_all_cn
+AUM-AL20B_all_cn
+AUM-AL30B_all_cn
+AUM-TL00A_cmccco_cn
+AUM-TL20B_cmccco_cn
+AUM-TL30B_cmccco_cn
+```
+
+These correspond to different models, CUST branches, carriers, camera/fingerprint configurations, and hardware variants.  
+Different CUST and hardware configurations cannot be solved by changing only `ro.product.model`, and vendor/cust/oeminfo must never be mixed blindly.
+
+Red lines:
+
+```text
+Only use model/version/cust information from the stock package as profile source data;
+do not cross-flash vendor/cust/modemst/oeminfo/persist between models;
+do not hardcode the 3+32 partition table onto 2+16 devices.
+```
+
+## Expansion profiles
+
+### Validated 3GB + 32GB profile
+
+```text
+p54 system:    3,670,016 – 12,058,624   about 4 GiB
+p55 userdata: 12,058,625 – 61,071,326   about 23.37 GiB, f2fs
+```
+
+This is the verified layout on the current AUM-AL00 32GB device.
+
+### 2GB + 16GB profile
+
+4PDA 16GB example:
+
+```text
+p54 system:    3,670,016 – 12,058,624   about 4 GiB
+p55 userdata: 12,058,625 – 21,491,679   about 4.5 GiB, f2fs
+```
+
+Important: this is a **16GB example**, not for the current 32GB device. A real 2+16 device or its stock GPT must be verified before packaging.
+
+## Detection fields
+
+The ZIP script must collect:
+
+```text
+Model:
+  ro.product.vendor.model
+  ro.product.vendor.device
+  ro.hw.oemName
+  vendor/build.prop fingerprint
+
+Storage:
+  blockdev --getsize64 /dev/block/mmcblk0
+  p54/p55 Start / End from parted unit s print
+
+Memory:
+  /proc/meminfo MemTotal
+
+Current OS:
+  ro.build.display.id
+  ro.build.version.release
+```
+
+Then match:
+
+```text
+profiles/<MODEL>_<RAM>_<STORAGE>.env
+```
+
+Examples:
+
+```text
+profiles/AUM-AL00_2G_32G.env
+profiles/AUM-AL20_3G_32G.env
+profiles/AUM-AL00_2G_16G.env
+profiles/AUM-TL00_2G_32G.env
+```
+
+If no profile matches, the script must abort. No guessing.
+
+## Recommended ZIP layout
+
+```text
+Honor7A_MultiModel_OneClick.zip
+├── META-INF/com/google/android/update-binary
+├── tools/
+│   ├── common.sh
+│   ├── detect_profile.sh
+│   ├── expand_system_dynamic.sh
+│   └── flash_selected.sh
+├── profiles/
+│   ├── AUM-AL00_2G_32G.env
+│   ├── AUM-AL20_3G_32G.env
+│   ├── AUM-AL00_2G_16G.env
+│   └── AUM-TL00_2G_32G.env
+├── images/
+│   ├── miui12/
+│   │   └── system.img.raw
+│   ├── los17/
+│   │   └── system.img.raw
+│   ├── kernels/
+│   │   ├── p41_p1a.img
+│   │   ├── p41_v3_all.img
+│   │   └── p41_factory.img
+│   ├── vendor/
+│   │   ├── AUM-AL00_vendor.img
+│   │   └── AUM-AL20_vendor.img
+│   └── ramdisk/
+│       ├── AUM-AL00_ramdisk.img
+│       └── AUM-AL20_ramdisk.img
+└── tools_bin/
+    ├── parted
+    ├── mke2fs
+    ├── make_f2fs
+    └── resize2fs
+```
+
+## 2+16 special notes
+
+```text
+MIUI 12 Global GSI + 2GB RAM has noticeable memory pressure;
+do not enable global AOSP low_ram unless separately validated;
+userdata after expansion is only about 4.5GiB, so app space is limited;
+zram 1.5GB and swap/userdata behavior need review;
+Open Camera and lightweight apps are recommended.
+```
+
+## 3+32 special notes
+
+```text
+All current fixes and root detection audits are mainly based on 32GB AUM-AL00;
+if AUM-AL20 has rear fingerprint/dual camera, fingerprint enrollment remains blocked by missing Settings activities;
+MIUI camera private vendor tag issue remains;
+vendor/cust must match the exact model and must not be copied from AL00 blindly.
+```
+
+## User experience
+
+For the user, it can still feel like one click:
+
+1. Put the ZIP on external SD/OTG;
+2. Create `CONFIRM_WIPE_DATA`;
+3. Optionally create `ROM=miui12` / `ROM=los17` and `KERNEL=p1a` / `v3all` / `factory`;
+4. Install the ZIP in TWRP;
+5. The script detects model and storage, selects the profile, expands partitions, and flashes.
+
+Internally, the rule is refusal-first: **if detection does not match, stop. Never guess or force-flash.**
