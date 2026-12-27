@@ -1,0 +1,29 @@
+Measured non-personal device profile only; no personal data collected.
+
+ADB connection: 5037
+ro.product.device=msm8937_64
+ro.hw.oemName=AUM-AL00A
+ro.build.display.id=AUM-AL00 8.0.0.204(C00)
+ro.build.fingerprint=HONOR/AUM-AL00/HWAUM-Q:8.0.0/HONORAUM-AL00/204(C00):user/release-keys
+ro.build.version.release=10
+ro.build.type=userdebug
+ro.debuggable=1
+ro.adb.secure=0
+ro.boot.selinux=permissive
+getenforce=Permissive
+MemTotal=2905320 kB
+eMMC total sectors=61071360
+p41 kernel bytes=58720256
+p42 ramdisk bytes=16777216
+p43 recovery_ramdisk bytes=33554432
+p51 vendor bytes=637534208
+p54 system bytes=4294967808 (8388609 sectors)
+p55 userdata bytes=25094503424 (49012702 sectors)
+
+Inferred from measured sizes and known AUM GPT layout:
+p54 system start=3670016 end=12058624
+p55 userdata start=12058625 end=61071326
+
+Not read or copied:
+/sdcard, /storage/emulated/0, /data/data, /data/user/0,
+Wi-Fi credentials, accounts, app data, IMEI, serial number, ADB keys, raw logs.
