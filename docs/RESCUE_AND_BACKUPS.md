@@ -1,5 +1,7 @@
 # Rescue, Partition Layout, and Backup Discipline
 
+See `docs/DISCLAIMER.md` before doing any partition or firmware operation.
+
 ## Honor 7A Huawei-specific boot layout
 
 This device has **no traditional `boot` partition**. Huawei splits boot/recovery/erecovery into separate kernel and ramdisk partitions.
