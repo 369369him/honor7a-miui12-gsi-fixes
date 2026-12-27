@@ -1,0 +1,6 @@
+id=honor7a_hostapd_bridge
+name=Honor7A phh Hostapd HIDL Bridge
+version=v3
+versionCode=3
+author=honor7a-fixes
+description=Registers the phh TrebleApp Hostapd HIDL stub with a rapid-restart compatibility fix (wait for stale init hostapd to stop). Requires the framework VINTF hostapd declaration.
