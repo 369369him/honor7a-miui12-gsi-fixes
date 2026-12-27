@@ -21,7 +21,7 @@ English summary: A curated, sanitized collection of scripts, patches, diagnostic
 | Path | Content |
 |---|---|
 | `docs/` | Device profile, fix status, root detection audit, module compatibility, ADB dialog analysis, audio/region notes |
-| `tools/` | Original scripts and patches: diagnostic logging switch, hotspot bridge, WiFi compatibility patch, brightness/powerkey patches, kernel patch, telephony IMS boot helper |
+| `tools/` | Original scripts and patches: diagnostic logging switch, hotspot bridge, WiFi compatibility patch, brightness/powerkey patches, kernel patch, telephony IMS boot helper, multi-capacity one-click flash framework |
 | `evidence/` | Sanitized read-only diagnostics, detector log, checksums, class/string scan summaries |
 | `MANIFEST.sha256` | SHA-256 checksums for all packaged files |
 
@@ -92,3 +92,4 @@ English summary: A curated, sanitized collection of scripts, patches, diagnostic
 25. `docs/HANDOFF_DOCUMENT_INDEX.md`
 26. `docs/MIUI12_KNOWN_LIMITATIONS.md`
 27. `docs/MULTI_MODEL_FLASH_PLAN.md`
+28. `tools/one_click_flash/README.md`
