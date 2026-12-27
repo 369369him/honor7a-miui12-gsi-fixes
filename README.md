@@ -88,3 +88,4 @@ English summary: A curated, sanitized collection of scripts, patches, diagnostic
 22. `docs/HOTSPOT_V6_PATCH_NOTES.md`
 23. `tools/hotspot_bridge/README_BUILD.md`
 24. `docs/DISCLAIMER.md`
+25. `docs/HANDOFF_DOCUMENT_INDEX.md`
