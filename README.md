@@ -25,11 +25,18 @@
 | `evidence/` | 脱敏后的只读诊断、检测器日志、校验和、类/字符串扫描摘要 |
 | `MANIFEST.sha256` | 本仓库所有文件的 SHA-256 校验清单 |
 
-### 明确不包含的内容
+### 主仓库树不包含的内容
 
-- 原厂固件、vendor/system/recovery/DTB/boot/kernel 镜像、MIUI/Honor APK、GuardProvider、TrebleApp、DocumentsUI APK、Google Play services APK、Open Camera APK、ReSukiSU 管理器 APK、第三方检测器 APK 与第三方模块 ZIP。
+- 大镜像不放主仓库树，统一放 GitHub Releases，见下面“Release 下载”。
 - 个人数据：IMEI、序列号、Wi-Fi 密码、ADB 密钥、小米账号信息、电话号码、邮箱、原始未脱敏日志。
 - WSL 虚拟磁盘（`ext4.vhdx`）与完整内核源码树。
+
+### Release 下载
+
+- MIUI12 READY CURRENT 分卷发布：`v1.0.0-aum-al00a-miui12-ready`  
+  https://github.com/369369him/honor7a-miui12-gsi-fixes/releases/tag/v1.0.0-aum-al00a-miui12-ready
+- LOS17.1 镜像、最终 V3 all 内核、ReSukiSU 管理器与保存补丁：`v1.0.0-los17-archive`  
+  https://github.com/369369him/honor7a-miui12-gsi-fixes/releases/tag/v1.0.0-los17-archive
 
 ### 已验证修复 / 功能
 
@@ -100,6 +107,8 @@
 26. `docs/MIUI12_KNOWN_LIMITATIONS.md`
 27. `docs/MULTI_MODEL_FLASH_PLAN.md`
 28. `tools/one_click_flash/README.md`
+29. `docs/LOS17_RELEASE_INDEX.md`
+30. `docs/REPOSITORY_ORGANIZATION.md`
 
 ---
 
@@ -128,11 +137,18 @@ This is a GitHub-ready, sanitized collection of scripts, patches, documentation,
 | `evidence/` | Sanitized read-only diagnostics, detector log, checksums, class/string scan summaries |
 | `MANIFEST.sha256` | SHA-256 checksum list for all packaged files |
 
-### Intentionally Not Included
+### Intentionally Not in the Main Tree
 
-- Stock firmware, vendor/system/recovery/DTB/boot/kernel images, MIUI/Honor APKs, GuardProvider, TrebleApp, DocumentsUI APK, Google Play services APK, Open Camera APK, ReSukiSU manager APK, third-party detector APKs, and third-party module ZIPs.
+- Large images are not stored in the main tree. See Releases below.
 - Personal data: IMEI, serial number, Wi-Fi passwords, ADB keys, Xiaomi account information, phone numbers, emails, or raw unredacted logs.
 - WSL virtual disk (`ext4.vhdx`) and full kernel source tree.
+
+### Release Downloads
+
+- MIUI12 READY CURRENT split release: `v1.0.0-aum-al00a-miui12-ready`  
+  https://github.com/369369him/honor7a-miui12-gsi-fixes/releases/tag/v1.0.0-aum-al00a-miui12-ready
+- LOS17.1 images, final V3 all kernel, ReSukiSU manager, and saved patches: `v1.0.0-los17-archive`  
+  https://github.com/369369him/honor7a-miui12-gsi-fixes/releases/tag/v1.0.0-los17-archive
 
 ### Verified Fixes / Features
 
@@ -203,3 +219,5 @@ This is a GitHub-ready, sanitized collection of scripts, patches, documentation,
 26. `docs/MIUI12_KNOWN_LIMITATIONS.md`
 27. `docs/MULTI_MODEL_FLASH_PLAN.md`
 28. `tools/one_click_flash/README.md`
+29. `docs/LOS17_RELEASE_INDEX.md`
+30. `docs/REPOSITORY_ORGANIZATION.md`
