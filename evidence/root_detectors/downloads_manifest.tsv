@@ -1,0 +1,13 @@
+category	name	id_or_package	version	size_bytes	sha256	url
+detector	Securify-2.1.0-release.apk	io.github.rabehx.securify	2.1.0-foss	8102260	8f531882a37cdc8d900c4f222a068d13571f026a2ab7834fff0f81e6a8e1d5a2	https://github.com/RabehX/Securify/releases/tag/v2.1.0
+detector	native-root-detector-v7.7.0.apk	com.reveny.nativecheck	7.7.0	4659875	1033d24102af2632fe5c379e28c9ea9a20bc1d570e171ac3e50f8afd35fc4bd6	https://github.com/reveny/Android-Native-Root-Detector/releases/tag/v7.7.0
+detector	SecurityRiskAndroid-v0.1.1-app-debug.apk	com.example.securitysample	1.0	1906129	48dd9aa14e99fcb690683fbd23ebaa67b8df2d9de733040b5d26d4a62b23165b	https://github.com/radito/SecurityRiskAndroid/releases/tag/v.0.1.1
+module	ksu_module_susfs_1.5.2+.zip	susfs4ksu	v1.5.2+_R28	911798	abcd6bf456ea8189298d9e496faa440201d90e4f0bd93b83c0527589001c9376	https://github.com/sidex15/susfs4ksu-module/releases/tag/v1.5.2%2B_R28
+module	BRENE-v0.0.79.zip	brene	v0.0.79	122813	9dec830f5e9bb4f256d48c87b12b4c9a9ae10c6b87951b1f89b4d29d3fd52abc	https://github.com/rrr333nnn333/BRENE/releases/tag/v0.0.79
+module	ReSuSFS.zip	ReSuSFS	v26.10.23	267182	e09e71645170f715c3ce98ce74aa0f17fa1faba3e9533862010e905260e6dd34	https://github.com/ahmed-alnassif/ReSuSFS/releases/tag/v26.10.23
+module	Zygisk-Next-1.5.3-880-22a1bf5-release.zip	zygisksu	1.5.3	6638473	186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67	https://github.com/Dr-TSNG/ZygiskNext/releases/tag/v1.5.3
+module	Zygisk-Assistant-v2.1.4-1013f8a-release.zip	zygisk-assistant	v2.1.4	392961	9eca30a269dc676a66f67a9339185dee55cccd47dc1fc8eeea5416124626d67a	https://github.com/snake-4/Zygisk-Assistant/releases/tag/v2.1.4
+module	HMA-OSS-ZYGISK-oss-179-release.zip	hma_oss_zygisk	oss-179	2631968	c7b99d668db58bb0acb51cbb01859b8c7736b978957d4dcad83bd177edb65e4d	https://github.com/frknkrc44/HMA-OSS/releases/tag/oss-179
+module	Tricky-Store-OSS-v3.1.0-172-41383f5-Release.zip	tricky_store	v3.1.0	1289252	f1df8a04d2d020b9c4dda304d22c69ac62be8bdd6187a7bf0a3b94ec2152c9c3	https://github.com/beakthoven/TrickyStoreOSS/releases/tag/v3.1.0
+module	Tricky-Store-v1.4.1-245-72b2e84-release.zip	tricky_store	v1.4.1	2840600	2f5e73fcba0e4e43b6e96b38f333cbe394873e3a81cf8fe1b831c2fbd6c46ea9	https://github.com/5ec1cff/TrickyStore/releases/tag/1.4.1
+module	FuseHide-1.249_249-ed525fd-release.zip	FuseHide	v249	9307505	00336676f32d6e58c330bffbfa3c0a8b78139b1d4402ae0d8e153aae5d9a98a7	https://github.com/XiaoTong6666/FuseHide/releases/tag/v249
