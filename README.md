@@ -47,6 +47,7 @@ English summary: A curated, sanitized collection of scripts, patches, diagnostic
 
 ## Known limitations / unresolved
 
+- **SELinux is currently Permissive, not Enforcing.** This is a real runtime state caused by the MIUI 12 GSI + EMUI8 vendor compatibility chain (`sdfix5`), not a cosmetic spoof. See `docs/MIUI12_KNOWN_LIMITATIONS.md`.
 - Fingerprint enrollment blocked because Settings lacks `ChooseLockPattern` / `ChooseLockPassword` activities.
 - Default browser and default camera are unset; MIUI camera itself may crash on Xiaomi private vendor tag.
 - Health app `com.mi.health` may still crash due to missing `libwcdb.so` inside its APK.
@@ -89,3 +90,5 @@ English summary: A curated, sanitized collection of scripts, patches, diagnostic
 23. `tools/hotspot_bridge/README_BUILD.md`
 24. `docs/DISCLAIMER.md`
 25. `docs/HANDOFF_DOCUMENT_INDEX.md`
+26. `docs/MIUI12_KNOWN_LIMITATIONS.md`
+27. `docs/MULTI_MODEL_FLASH_PLAN.md`
