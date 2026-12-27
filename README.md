@@ -51,6 +51,7 @@ English summary: A curated, sanitized collection of scripts, patches, diagnostic
 - Do **not** publish IMEI, serial number, ADB public keys, Wi-Fi passwords, account identifiers, or raw unredacted logs.
 - Scripts are device-specific research artifacts. Review before running; keep boot/kernel/partition backups.
 - Third-party modules and detectors are referenced by official URL and SHA-256 only; binaries are not redistributed here.
+- **Kernel compatibility:** the modified p41 kernel is validated for LineageOS 17.1 GSI and the current MIUI 12 Global GSI only. It may **not** boot or behave correctly with stock EMUI8; do not flash stock firmware over it without full backups. See `docs/KERNEL_MODIFICATIONS.md`.
 
 ## Quick reading order
 
@@ -59,3 +60,4 @@ English summary: A curated, sanitized collection of scripts, patches, diagnostic
 3. `docs/ROOT_DETECTION_AUDIT.md`
 4. `docs/MODULE_COMPATIBILITY.md`
 5. `docs/ADB_AUTH_DIALOG_ANALYSIS.md`
+6. `docs/KERNEL_MODIFICATIONS.md`
