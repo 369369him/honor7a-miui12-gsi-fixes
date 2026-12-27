@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<features>
+    <!-- Honor 7A AUM-AL00 on MIUI12 GSI: use standard CameraManager torch path -->
+    <bool name="support_android_flashlight">true</bool>
+</features>
