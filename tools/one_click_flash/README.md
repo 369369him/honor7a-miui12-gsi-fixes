@@ -1,8 +1,8 @@
-# Honor7A AUM-AL00 一键刷机工具框架（TWRP）
+# Honor7A AUM-AL00 多机型一键刷机工具框架（TWRP，无镜像骨架）
 
 ## 目标
 
-在已经解锁 Bootloader 的 **HONOR AUM-AL00 / 荣耀畅玩 7A** 上，从原厂 EMUI8 或现有恢复环境进入 TWRP 后，通过一个 ZIP 自动完成：
+先制作用于后续填充镜像的**无镜像骨架框架**，支持按机型与容量拆分多个 ZIP。正式填入镜像后，在已解锁 Bootloader 的 Honor 7A AUM 系列上，从原厂 EMUI8 或现有恢复环境进入 TWRP，通过一个 ZIP 自动完成：
 
 1. 检测分区布局；
 2. 必要时把 `p54 system` 扩到约 4 GiB；
@@ -51,6 +51,45 @@ userdata 结束扇区从当前设备 GPT 的 p55 End 自动读取，不写死 32
   ```
   若 system 起始扇区不是 3,670,016，或剩余空间不足 4GiB + userdata，脚本直接中止。
 
+## 当前骨架状态
+
+当前包是 **FRAMEWORK_ONLY**：
+
+```text
+不含 system/vendor/ramdisk/kernel 镜像；
+不含 parted/mke2fs/make_f2fs 静态工具；
+允许 DRY_RUN=1 检测机型、容量、分区表与 profile；
+真正刷写会在缺少镜像时主动中止，避免误刷空包。
+```
+
+已生成无镜像骨架 ZIP：
+
+```text
+skeleton_zips/Honor7A_Framework_AllProfiles.zip
+skeleton_zips/Honor7A_MIUI12_3G32_FRAMEWORK.zip
+skeleton_zips/Honor7A_MIUI12_2G16_FRAMEWORK.zip
+skeleton_zips/Honor7A_LOS17_3G32_FRAMEWORK.zip
+skeleton_zips/Honor7A_LOS17_2G16_FRAMEWORK.zip
+skeleton_zips/Honor7A_KernelOnly_FRAMEWORK.zip
+skeleton_zips/SKELETON_MANIFEST.txt
+```
+
+重新生成骨架包：
+
+```bash
+python3 build_skeleton_zips.py
+```
+
+如果多机型差异过大，建议拆成多个包：
+
+```text
+Honor7A_MIUI12_3G32_FRAMEWORK.zip
+Honor7A_MIUI12_2G16_FRAMEWORK.zip
+Honor7A_LOS17_3G32_FRAMEWORK.zip
+Honor7A_LOS17_2G16_FRAMEWORK.zip
+Honor7A_KernelOnly_FRAMEWORK.zip
+```
+
 ## 推荐目录结构
 
 ```text
@@ -59,10 +98,16 @@ Honor7A_OneClick_TWRP.zip
 ├── META-INF/com/google/android/updater-script
 ├── tools/
 │   ├── common.sh
+│   ├── detect_profile.sh
 │   ├── expand_system_4gib.sh
-│   └── flash_rom.sh
+│   └── flash_selected.sh
 ├── config/
 │   └── default.conf
+├── profiles/
+│   ├── AUM-AL00_2G_32G.env
+│   ├── AUM-AL20_3G_32G.env
+│   ├── AUM-AL00_2G_16G.env
+│   └── AUM-TL00_2G_32G.env
 ├── roms/
 │   ├── miui12/
 │   │   └── system.img.raw
