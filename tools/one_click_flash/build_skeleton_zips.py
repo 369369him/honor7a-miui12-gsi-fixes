@@ -20,15 +20,21 @@ COMMON_FILES = [
 
 PROFILES = {
     "all": [
+        "profiles/AUM-AL00A_3G_32G.env",
         "profiles/AUM-AL00_2G_32G.env",
         "profiles/AUM-AL20_3G_32G.env",
         "profiles/AUM-AL00_2G_16G.env",
         "profiles/AUM-TL00_2G_32G.env",
     ],
     "3g32": [
+        "profiles/AUM-AL00A_3G_32G.env",
         "profiles/AUM-AL00_2G_32G.env",
         "profiles/AUM-AL20_3G_32G.env",
         "profiles/AUM-TL00_2G_32G.env",
+    ],
+    "al00a_3g32": [
+        "profiles/AUM-AL00A_3G_32G.env",
+        "profiles/AUM-AL00A_3G_32G.measured.txt",
     ],
     "2g16": [
         "profiles/AUM-AL00_2G_16G.env",
@@ -36,6 +42,8 @@ PROFILES = {
 }
 
 BUILDS = [
+    ("Honor7A_AUM-AL00A_3G32_MIUI12_FRAMEWORK.zip", "Honor7A_AUM-AL00A_3G32_MIUI12", "al00a_3g32", "miui12", "p1a", "YES"),
+    ("Honor7A_AUM-AL00A_3G32_FRAMEWORK.zip", "Honor7A_AUM-AL00A_3G32", "al00a_3g32", "miui12", "p1a", "YES"),
     ("Honor7A_Framework_AllProfiles.zip", "Honor7A_Framework_AllProfiles", "all", "miui12", "p1a", "YES"),
     ("Honor7A_MIUI12_3G32_FRAMEWORK.zip", "Honor7A_MIUI12_3G32", "3g32", "miui12", "p1a", "YES"),
     ("Honor7A_MIUI12_2G16_FRAMEWORK.zip", "Honor7A_MIUI12_2G16", "2g16", "miui12", "p1a", "YES"),
@@ -88,6 +96,35 @@ def build(name, package_name, profile_key, rom, kernel, expand):
         "  tools_bin/parted, mke2fs, make_f2fs, resize2fs\n\n"
         "For dry-run in TWRP, create /external_sd/Honor7A_OneClick/DRY_RUN.\n"
     )
+    package_readme = (
+        f"Package: {package_name}\n"
+        "Mode: FRAMEWORK_ONLY (no images included)\n"
+        "Target profile: AUM-AL00A_3G_32G\n"
+        "Measured identity: ro.hw.oemName=AUM-AL00A; display/fingerprint model=AUM-AL00\n"
+        "Measured RAM: MemTotal=2905320 kB (3GB class)\n"
+        "Measured storage: 32GB class; p54=4GiB expanded; p55=f2fs\n"
+        f"Default ROM: {rom}\n"
+        f"Default kernel: {kernel}\n"
+        "This package is local-only and contains no personal data.\n\n"
+        "Before flashing:\n"
+        "  1. Add verified images to the paths listed in IMAGES_REQUIRED.txt.\n"
+        "  2. Add required recovery tools to tools_bin/ if recovery lacks them.\n"
+        "  3. Change config/package.conf PACKAGE_MODE from FRAMEWORK_ONLY to READY.\n"
+        "  4. Put the ZIP on external SD/OTG and create CONFIRM_WIPE_DATA only when ready.\n"
+    )
+    images_required = (
+        "Required image slots for this package:\n"
+        "  images/miui12/AUM-AL00A_3G_32G/system.img.raw\n"
+        "  images/kernels/p1a.img\n\n"
+        "Recommended image slots:\n"
+        "  images/vendor/AUM-AL00A_3G_32G/vendor.img\n"
+        "  images/ramdisk/AUM-AL00A_3G_32G/ramdisk.img\n\n"
+        "Recovery tools if missing:\n"
+        "  tools_bin/parted\n"
+        "  tools_bin/mke2fs\n"
+        "  tools_bin/make_f2fs\n"
+        "  tools_bin/resize2fs\n"
+    )
     with zipfile.ZipFile(zpath, "w") as zf:
         for rel in COMMON_FILES:
             src = os.path.join(HERE, rel)
@@ -98,6 +135,11 @@ def build(name, package_name, profile_key, rom, kernel, expand):
         add_file(zf, "config/package.conf", data=package_conf.encode("utf-8"))
         add_file(zf, "config/default.conf", data=package_conf.encode("utf-8"))
         add_file(zf, "images/README.txt", data=image_readme.encode("utf-8"))
+        add_file(zf, "PACKAGE_README.txt", data=package_readme.encode("utf-8"))
+        add_file(zf, "IMAGES_REQUIRED.txt", data=images_required.encode("utf-8"))
+        pc_check = os.path.join(HERE, "local_dryrun_check.py")
+        if os.path.isfile(pc_check):
+            add_file(zf, "pc_check/local_dryrun_check.py", src=pc_check, mode=0o755)
         add_file(zf, "images/.keep", data=b"")
         add_file(zf, "kernels/.keep", data=b"")
         add_file(zf, "ramdisk/.keep", data=b"")

@@ -71,8 +71,48 @@ skeleton_zips/Honor7A_MIUI12_2G16_FRAMEWORK.zip
 skeleton_zips/Honor7A_LOS17_3G32_FRAMEWORK.zip
 skeleton_zips/Honor7A_LOS17_2G16_FRAMEWORK.zip
 skeleton_zips/Honor7A_KernelOnly_FRAMEWORK.zip
+skeleton_zips/Honor7A_AUM-AL00A_3G32_FRAMEWORK.zip
 skeleton_zips/SKELETON_MANIFEST.txt
 ```
+
+其中 `Honor7A_AUM-AL00A_3G32_FRAMEWORK.zip` 是按当前已连接手机实测生成的**同机型同架构**骨架包：
+
+```text
+ro.hw.oemName = AUM-AL00A
+display/fingerprint model = AUM-AL00
+MemTotal = 2905320 kB（约 3GB RAM）
+storage = 32GB
+p54 system = 4GiB 已扩容
+p55 userdata = 23.37GiB f2fs
+```
+
+实测文件 `profiles/AUM-AL00A_3G_32G.measured.txt` 只包含非个人设备结构字段；未读取内部存储、应用数据、账号、Wi‑Fi 密码、IMEI、序列号或 ADB 公钥。
+
+第一个正式命名的本地 MIUI12 包：
+
+```text
+skeleton_zips/Honor7A_AUM-AL00A_3G32_MIUI12_FRAMEWORK.zip
+```
+
+它是 `FRAMEWORK_ONLY`，不含镜像；用于锁定同机型同架构 MIUI12 刷机包结构与镜像槽位。填入真实镜像并把 `PACKAGE_MODE` 改为 `READY` 后，才可用于正式刷入。
+
+完整 `Honor7A_AUM-AL00A_3G32_MIUI12_READY_CURRENT.zip` 已在本地生成并校验完成，但**不上传 GitHub**：
+
+```text
+原因 1：包含 p54 system / p51 vendor / p42 ramdisk / p41 kernel 设备系统链镜像；
+原因 2：体积约 5.0 GB，超过 GitHub 网页上传限制，不适合作为仓库文件。
+```
+
+本地生成方式见 `export_system_chain.py`、`import_system_and_build_ready.py` 与 `build_ready_current_miui12_zip.py`；公开仓库只保留自写脚本、profile、校验清单和无镜像骨架包。
+
+本机只读 dry-run 校验：
+
+```bash
+python3 local_dryrun_check.py
+```
+
+它会通过 ADB 读取最小非个人字段，确认当前手机是否匹配 `AUM-AL00A_3G_32G` profile。  
+当前实测结果：`RESULT=MATCH`。
 
 重新生成骨架包：
 
