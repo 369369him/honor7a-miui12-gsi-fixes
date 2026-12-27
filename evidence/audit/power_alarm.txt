@@ -1,0 +1,49 @@
+---wake-locks---
+  mWakefulness=Asleep
+  mBootCompleted=true
+  mUserActivitySummary=0x0
+  mHoldingWakeLockSuspendBlocker=false
+  mHoldingDisplaySuspendBlocker=false
+  mDozeAfterScreenOff=true
+  mMinimumScreenOffTimeoutConfig=10000
+  mScreenOffTimeoutSetting=60000
+  mMaximumScreenOffTimeoutFromDeviceAdmin=9223372036854775807 (enforced=false)
+  mDozeScreenStateOverrideFromDreamManager=0
+  mDozeScreenBrightnessOverrideFromDreamManager=-1
+Wake Locks: size=0
+  mBootCompleted=true
+---deviceidle---
+  mLightEnabled=true  mDeepEnabled=true
+  mScreenOn=false
+  mCharging=true
+  mState=ACTIVE mLightState=ACTIVE
+---alarm-summary---
+  Pending alarm batches: 44
+---battery-history---
+          +3m54s222ms (2) 097 stats=0:"wakelock-change"
+          +7m38s929ms (2) 098 -wake_lock stats=0:"wakelock-change"
+         +13m40s196ms (2) 099 stats=0:"wakelock-change"
+      Discharge screen off time: 7h 21m 53s 300ms  (from 53 steps)
+      Discharge screen off device idle time: 9h 13m 54s 300ms  (from 30 steps)
+      Charge screen off time: 2h 12m 22s 100ms  (from 76 steps)
+        Charge screen off time: 6h 14m 34s 600ms  (from 4 steps)
+        Charge screen off time: 4h 49m 51s 100ms  (from 15 steps)
+        Discharge screen off time: 3h 25m 13s 400ms  (from 22 steps)
+        Charge screen off time: 1h 7m 46s 800ms  (from 15 steps)
+        Charge screen off time: 1h 29m 11s 0ms  (from 9 steps)
+        Charge screen off time: 4h 20m 15s 500ms  (from 11 steps)
+        Charge screen off time: 3h 42m 36s 300ms  (from 25 steps)
+        Charge screen off time: 17h 50m 12s 800ms  (from 1 steps)
+  Time on battery: 551ms (0.0%) realtime, 551ms (100.0%) uptime
+  Time on battery screen off: 0ms (0.0%) realtime, 0ms (0.0%) uptime
+  Time on battery screen doze: 0ms (0.0%)
+  Screen off discharge: 0 mAh
+  Screen doze discharge: 0 mAh
+  Device light doze discharge: 0 mAh
+  Device deep doze discharge: 0 mAh
+  Screen on: 551ms (100.0%) 0x, Interactive: 551ms (100.0%)
+    Amount discharged while screen on: 0
+    Amount discharged while screen off: 0
+    Amount discharged while screen doze: 0
+    Wake lock PhoneWindowManager.mPowerKeyWakeLock realtime
+    Wake lock CMWakeLock realtime
