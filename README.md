@@ -4,7 +4,7 @@
 
 > **免责声明 / Disclaimer:** 本仓库仅记录个人实验与脱敏研究资料，不是刷机教程、成品 ROM、技术支持或保修承诺。任何参考、照搬、运行或改编本仓库内容导致的设备无法开机、基带/IMEI/分区/内核损坏、数据丢失或其他损失，均由操作者自行承担；作者与仓库所有者不承担责任。详见 [docs/DISCLAIMER.md](docs/DISCLAIMER.md)。
 
-这是面向 GitHub 整理的 **Honor 7A / 荣耀畅玩 7A (AUM-AL00)** 移植与修复资料包。内容只包含本人编写的脚本、补丁、文档和脱敏后的诊断记录；不包含任何原厂固件、vendor/system 镜像、MIUI/Honor 专有 APK、第三方 root 管理器 APK、IMEI、序列号、ADB 公钥或 Wi-Fi 密码。
+这是面向 GitHub 整理的 **Honor 7A / 荣耀畅玩 7A (AUM-AL00)** 移植与修复资料包。主仓库树包含本人编写的脚本、补丁、文档、无镜像骨架包和脱敏后的诊断记录；**大镜像与成品归档放在 GitHub Releases**，见下面“Release 下载”。Release 中仅归档本项目明确列出的 LOS17.1 社区镜像、当前系统链镜像、研究内核、ReSukiSU 管理器与保存补丁；不上传原厂完整固件包、MIUI/Honor 专有 APK、IMEI、序列号、ADB 公钥或 Wi-Fi 密码。
 
 ### 设备与环境
 
@@ -119,7 +119,7 @@
 
 > **Disclaimer:** This repository is a personal, sanitized research archive. It is not a flashing tutorial, finished ROM, support channel, or warranty. Anyone who copies, adapts, runs, or relies on anything here does so entirely at their own risk. The author and repository owner accept no responsibility for boot failure, baseband/IMEI/partition/kernel damage, data loss, or any other direct or indirect loss. See [docs/DISCLAIMER.md](docs/DISCLAIMER.md).
 
-This is a GitHub-ready, sanitized collection of scripts, patches, documentation, and diagnostic notes for porting and repairing **Honor 7A / 荣耀畅玩 7A (AUM-AL00)**. It contains only original scripts, patches, notes, and sanitized evidence. It does **not** contain stock firmware, vendor/system images, MIUI/Honor proprietary APKs, third-party root manager APKs, IMEI, serial numbers, ADB public keys, or Wi-Fi passwords.
+This is a GitHub-ready, sanitized collection of scripts, patches, documentation, and diagnostic notes for porting and repairing **Honor 7A / 荣耀畅玩 7A (AUM-AL00)**. The main repository tree contains original scripts, patches, notes, no-image framework ZIPs, and sanitized evidence. **Large images and finished archives are published in GitHub Releases**; see “Release Downloads” below. Releases contain only the explicitly listed LOS17.1 community images, current system-chain images, research kernels, the ReSukiSU manager, and saved patches. Stock full firmware packages, MIUI/Honor proprietary APKs, IMEI, serial numbers, ADB public keys, and Wi-Fi passwords are not published.
 
 ### Device and Environment
 
