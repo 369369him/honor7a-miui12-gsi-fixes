@@ -60,8 +60,23 @@ Do not flash the stock firmware package directly onto the currently patched devi
 
 - KernelSU: https://github.com/tiann/KernelSU
 - ReSukiSU: https://github.com/ReSukiSU/ReSukiSU
+- BakaSU (root base used for built-in `v4.2.0-rc3`): https://github.com/Baka-SU/BakaSU
+- Honor 7A 3.18.66 kernel source actually used: https://github.com/algphello/kernel_huawei_msm8937 @ `0efcbca1244c13e9c30164ee8c74ffb403277d9c`
 - SUSFS4KSU original: https://gitlab.com/simonpunk/susfs4ksu
 - sidex15 SUSFS module docs: https://github.com/sidex15/susfs4ksu-module/wiki
+
+## Device trees and related platform references
+
+- `algphello/android_device_honor_msm8937_64` (TWRP/partition reference): https://github.com/algphello/android_device_honor_msm8937_64
+- `algphello/android_device_honor_AUM-L29` (AUM-L29 device tree reference): https://github.com/algphello/android_device_honor_AUM-L29
+- `hw8937` organization (kernel/TWRP/Halium/local_manifests/lk2nd research): https://github.com/hw8937
+- `QiTianCatKiss/kernel_huawei_enjoy8_msm8937` (Enjoy 8 3.18-stable hook/packaging reference only): https://github.com/QiTianCatKiss/kernel_huawei_enjoy8_msm8937
+- `Huawei-Y6-2018-ATU-L21` (same-SoC ATU-L21 reference): https://github.com/Huawei-Y6-2018-ATU-L21
+- `LineageOS/android_device_xiaomi_land` (Redmi 3S same-SoC init/USB reference): https://github.com/LineageOS/android_device_xiaomi_land
+- `LineageOS/android_kernel_xiaomi_msm8937`: https://github.com/LineageOS/android_kernel_xiaomi_msm8937
+- `erfanoabdi/ErfanGSIs` and `phhusson/treble_experimentations`: https://github.com/erfanoabdi/ErfanGSIs , https://github.com/phhusson/treble_experimentations
+
+See `docs/KERNEL_MODIFICATIONS.md` for the compatibility warning: the modified p41 kernel is validated for LineageOS 17.1 GSI and the current MIUI 12 Global GSI, **not** for stock EMUI8.
 
 ## Hardware references
 
