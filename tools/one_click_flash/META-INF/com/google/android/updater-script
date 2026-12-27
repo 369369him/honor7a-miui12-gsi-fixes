@@ -1,0 +1,2 @@
+ui_print("Honor7A AUM-AL00 OneClick TWRP package");
+ui_print("See update-binary for actual implementation");
