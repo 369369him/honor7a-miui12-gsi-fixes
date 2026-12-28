@@ -112,6 +112,7 @@
 31. `docs/MIUI12_RELEASE_INDEX.md`
 32. `docs/STOCK_FIRMWARE_MODEL_INDEX.md`
 33. `docs/RELATED_GITHUB_PROJECTS.md`
+34. `docs/AUM_VARIANT_AND_STOCK_DIFFERENCES.md`
 
 ---
 
@@ -227,3 +228,4 @@ This is a GitHub-ready, sanitized collection of scripts, patches, documentation,
 31. `docs/MIUI12_RELEASE_INDEX.md`
 32. `docs/STOCK_FIRMWARE_MODEL_INDEX.md`
 33. `docs/RELATED_GITHUB_PROJECTS.md`
+34. `docs/AUM_VARIANT_AND_STOCK_DIFFERENCES.md`
